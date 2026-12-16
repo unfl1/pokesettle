@@ -104,6 +104,8 @@ def discover(service, request, *, model_scope=nullcontext):
         "lt": operator.lt,
     }
     for pokemon in service.catalog.items.values():
+        if request.regulation_id and request.regulation_id not in (pokemon.eligible_regulations or ()):
+            continue
         matching, uncertain = True, False
         for condition, expected in predicates:
             if condition.field == "name":

@@ -9,7 +9,7 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
-from backend.app.battle.damage import DamageInput, calculate_damage
+from backend.app.battle.damage import DamageInput, calculate_damage, damage_move_options
 from backend.app.catalog import Catalog
 from backend.app.core.config import ROOT, Settings
 from backend.app.core.errors import ServiceError
@@ -328,3 +328,21 @@ def test_team_hp_percent_uses_reference_maximum_and_reports_estimate(actual_engi
         assert ko["current_hp"] == hp
         assert ko["hp_basis"] == "team_percent_estimate"
         assert ko["qualifying_rolls"] == sum(n >= hp for n in result["damage"]["rolls"])
+
+
+def test_patched_move_options_feed_the_reference_calculator(actual_engine):
+    settings, catalog = actual_engine
+    hydreigon = {row["name"]: row for row in damage_move_options(catalog, "pokemon:635")["items"]}
+    assert hydreigon["rock-slide"]["accuracy"] == 95
+    assert hydreigon["roost"]["methods"] == ["official-patch"]
+    assert hydreigon["roost"]["supported"] is False
+
+    umbreon = {row["name"]: row for row in damage_move_options(catalog, "pokemon:197")["items"]}
+    assert umbreon["play-rough"]["supported"] is True
+    body = request_body(move="Play Rough")
+    body["attacker"]["pokemonId"] = "pokemon:197"
+    result = calculate_damage(DamageInput.model_validate(body), catalog, settings)
+    assert len(result["calculation"]["damage"]["rolls"]) == 16
+    assert result["learnset_reference"]["champions_verified"] is True
+    assert any(source["url"].endswith("/877.html") for source in result["learnset_reference"]["sources"])
+    assert result["in_game_verified"] is result["legality_verified"] is False

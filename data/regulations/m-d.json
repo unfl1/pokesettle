@@ -1,0 +1,2200 @@
+{
+  "regulation_id": "M-D",
+  "starts_at": "2026-12-02T02:00:00Z",
+  "ends_at": "2027-03-03T02:00:00Z",
+  "collected_at": "2026-12-16",
+  "source_url": "https://champions-news.pokemon-home.com/ko/page/878.html",
+  "pokemon_source_url": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/ko/pokemon.html",
+  "held_items_source_url": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/ko/item.html",
+  "eligible_pokemon": {
+    "pokemon:3": {
+      "official_form_id": "0003-000",
+      "en": "Venusaur",
+      "ko": "이상해꽃"
+    },
+    "pokemon:6": {
+      "official_form_id": "0006-000",
+      "en": "Charizard",
+      "ko": "리자몽"
+    },
+    "pokemon:9": {
+      "official_form_id": "0009-000",
+      "en": "Blastoise",
+      "ko": "거북왕"
+    },
+    "pokemon:15": {
+      "official_form_id": "0015-000",
+      "en": "Beedrill",
+      "ko": "독침붕"
+    },
+    "pokemon:18": {
+      "official_form_id": "0018-000",
+      "en": "Pidgeot",
+      "ko": "피죤투"
+    },
+    "pokemon:24": {
+      "official_form_id": "0024-000",
+      "en": "Arbok",
+      "ko": "아보크"
+    },
+    "pokemon:25": {
+      "official_form_id": "0025-000",
+      "en": "Pikachu",
+      "ko": "피카츄"
+    },
+    "pokemon:26": {
+      "official_form_id": "0026-000",
+      "en": "Raichu",
+      "ko": "라이츄"
+    },
+    "pokemon:10100": {
+      "official_form_id": "0026-001",
+      "en": "Raichu (Alolan Form)",
+      "ko": "라이츄 (알로라의 모습)"
+    },
+    "pokemon:36": {
+      "official_form_id": "0036-000",
+      "en": "Clefable",
+      "ko": "픽시"
+    },
+    "pokemon:38": {
+      "official_form_id": "0038-000",
+      "en": "Ninetales",
+      "ko": "나인테일"
+    },
+    "pokemon:10104": {
+      "official_form_id": "0038-001",
+      "en": "Ninetales (Alolan Form)",
+      "ko": "나인테일 (알로라의 모습)"
+    },
+    "pokemon:40": {
+      "official_form_id": "0040-000",
+      "en": "Wigglytuff",
+      "ko": "푸크린"
+    },
+    "pokemon:45": {
+      "official_form_id": "0045-000",
+      "en": "Vileplume",
+      "ko": "라플레시아"
+    },
+    "pokemon:53": {
+      "official_form_id": "0053-000",
+      "en": "Persian",
+      "ko": "페르시온"
+    },
+    "pokemon:10108": {
+      "official_form_id": "0053-001",
+      "en": "Persian (Alolan Form)",
+      "ko": "페르시온 (알로라의 모습)"
+    },
+    "pokemon:59": {
+      "official_form_id": "0059-000",
+      "en": "Arcanine",
+      "ko": "윈디"
+    },
+    "pokemon:10230": {
+      "official_form_id": "0059-001",
+      "en": "Arcanine (Hisuian Form)",
+      "ko": "윈디 (히스이의 모습)"
+    },
+    "pokemon:65": {
+      "official_form_id": "0065-000",
+      "en": "Alakazam",
+      "ko": "후딘"
+    },
+    "pokemon:68": {
+      "official_form_id": "0068-000",
+      "en": "Machamp",
+      "ko": "괴력몬"
+    },
+    "pokemon:71": {
+      "official_form_id": "0071-000",
+      "en": "Victreebel",
+      "ko": "우츠보트"
+    },
+    "pokemon:80": {
+      "official_form_id": "0080-000",
+      "en": "Slowbro",
+      "ko": "야도란"
+    },
+    "pokemon:10165": {
+      "official_form_id": "0080-002",
+      "en": "Slowbro (Galarian Form)",
+      "ko": "야도란 (가라르의 모습)"
+    },
+    "pokemon:83": {
+      "official_form_id": "0083-000",
+      "en": "Farfetch’d",
+      "ko": "파오리"
+    },
+    "pokemon:94": {
+      "official_form_id": "0094-000",
+      "en": "Gengar",
+      "ko": "팬텀"
+    },
+    "pokemon:115": {
+      "official_form_id": "0115-000",
+      "en": "Kangaskhan",
+      "ko": "캥카"
+    },
+    "pokemon:121": {
+      "official_form_id": "0121-000",
+      "en": "Starmie",
+      "ko": "아쿠스타"
+    },
+    "pokemon:122": {
+      "official_form_id": "0122-000",
+      "en": "Mr. Mime",
+      "ko": "마임맨"
+    },
+    "pokemon:127": {
+      "official_form_id": "0127-000",
+      "en": "Pinsir",
+      "ko": "쁘사이저"
+    },
+    "pokemon:128": {
+      "official_form_id": "0128-000",
+      "en": "Tauros",
+      "ko": "켄타로스"
+    },
+    "pokemon:10250": {
+      "official_form_id": "0128-001",
+      "en": "Tauros (Paldean Form (Combat Breed))",
+      "ko": "켄타로스 (팔데아의 모습/컴뱃종)"
+    },
+    "pokemon:10251": {
+      "official_form_id": "0128-002",
+      "en": "Tauros (Paldean Form (Blaze Breed))",
+      "ko": "켄타로스 (팔데아의 모습/블레이즈종)"
+    },
+    "pokemon:10252": {
+      "official_form_id": "0128-003",
+      "en": "Tauros (Paldean Form (Aqua Breed))",
+      "ko": "켄타로스 (팔데아의 모습/워터종)"
+    },
+    "pokemon:130": {
+      "official_form_id": "0130-000",
+      "en": "Gyarados",
+      "ko": "갸라도스"
+    },
+    "pokemon:132": {
+      "official_form_id": "0132-000",
+      "en": "Ditto",
+      "ko": "메타몽"
+    },
+    "pokemon:134": {
+      "official_form_id": "0134-000",
+      "en": "Vaporeon",
+      "ko": "샤미드"
+    },
+    "pokemon:135": {
+      "official_form_id": "0135-000",
+      "en": "Jolteon",
+      "ko": "쥬피썬더"
+    },
+    "pokemon:136": {
+      "official_form_id": "0136-000",
+      "en": "Flareon",
+      "ko": "부스터"
+    },
+    "pokemon:142": {
+      "official_form_id": "0142-000",
+      "en": "Aerodactyl",
+      "ko": "프테라"
+    },
+    "pokemon:143": {
+      "official_form_id": "0143-000",
+      "en": "Snorlax",
+      "ko": "잠만보"
+    },
+    "pokemon:149": {
+      "official_form_id": "0149-000",
+      "en": "Dragonite",
+      "ko": "망나뇽"
+    },
+    "pokemon:154": {
+      "official_form_id": "0154-000",
+      "en": "Meganium",
+      "ko": "메가니움"
+    },
+    "pokemon:157": {
+      "official_form_id": "0157-000",
+      "en": "Typhlosion",
+      "ko": "블레이범"
+    },
+    "pokemon:10233": {
+      "official_form_id": "0157-001",
+      "en": "Typhlosion (Hisuian Form)",
+      "ko": "블레이범 (히스이의 모습)"
+    },
+    "pokemon:160": {
+      "official_form_id": "0160-000",
+      "en": "Feraligatr",
+      "ko": "장크로다일"
+    },
+    "pokemon:168": {
+      "official_form_id": "0168-000",
+      "en": "Ariados",
+      "ko": "아리아도스"
+    },
+    "pokemon:181": {
+      "official_form_id": "0181-000",
+      "en": "Ampharos",
+      "ko": "전룡"
+    },
+    "pokemon:184": {
+      "official_form_id": "0184-000",
+      "en": "Azumarill",
+      "ko": "마릴리"
+    },
+    "pokemon:186": {
+      "official_form_id": "0186-000",
+      "en": "Politoed",
+      "ko": "왕구리"
+    },
+    "pokemon:196": {
+      "official_form_id": "0196-000",
+      "en": "Espeon",
+      "ko": "에브이"
+    },
+    "pokemon:197": {
+      "official_form_id": "0197-000",
+      "en": "Umbreon",
+      "ko": "블래키"
+    },
+    "pokemon:199": {
+      "official_form_id": "0199-000",
+      "en": "Slowking",
+      "ko": "야도킹"
+    },
+    "pokemon:10172": {
+      "official_form_id": "0199-001",
+      "en": "Slowking (Galarian Form)",
+      "ko": "야도킹 (가라르의 모습)"
+    },
+    "pokemon:205": {
+      "official_form_id": "0205-000",
+      "en": "Forretress",
+      "ko": "쏘콘"
+    },
+    "pokemon:208": {
+      "official_form_id": "0208-000",
+      "en": "Steelix",
+      "ko": "강철톤"
+    },
+    "pokemon:211": {
+      "official_form_id": "0211-000",
+      "en": "Qwilfish",
+      "ko": "침바루"
+    },
+    "pokemon:212": {
+      "official_form_id": "0212-000",
+      "en": "Scizor",
+      "ko": "핫삼"
+    },
+    "pokemon:214": {
+      "official_form_id": "0214-000",
+      "en": "Heracross",
+      "ko": "헤라크로스"
+    },
+    "pokemon:227": {
+      "official_form_id": "0227-000",
+      "en": "Skarmory",
+      "ko": "무장조"
+    },
+    "pokemon:229": {
+      "official_form_id": "0229-000",
+      "en": "Houndoom",
+      "ko": "헬가"
+    },
+    "pokemon:248": {
+      "official_form_id": "0248-000",
+      "en": "Tyranitar",
+      "ko": "마기라스"
+    },
+    "pokemon:254": {
+      "official_form_id": "0254-000",
+      "en": "Sceptile",
+      "ko": "나무킹"
+    },
+    "pokemon:257": {
+      "official_form_id": "0257-000",
+      "en": "Blaziken",
+      "ko": "번치코"
+    },
+    "pokemon:260": {
+      "official_form_id": "0260-000",
+      "en": "Swampert",
+      "ko": "대짱이"
+    },
+    "pokemon:279": {
+      "official_form_id": "0279-000",
+      "en": "Pelipper",
+      "ko": "패리퍼"
+    },
+    "pokemon:282": {
+      "official_form_id": "0282-000",
+      "en": "Gardevoir",
+      "ko": "가디안"
+    },
+    "pokemon:302": {
+      "official_form_id": "0302-000",
+      "en": "Sableye",
+      "ko": "깜까미"
+    },
+    "pokemon:303": {
+      "official_form_id": "0303-000",
+      "en": "Mawile",
+      "ko": "입치트"
+    },
+    "pokemon:306": {
+      "official_form_id": "0306-000",
+      "en": "Aggron",
+      "ko": "보스로라"
+    },
+    "pokemon:308": {
+      "official_form_id": "0308-000",
+      "en": "Medicham",
+      "ko": "요가램"
+    },
+    "pokemon:310": {
+      "official_form_id": "0310-000",
+      "en": "Manectric",
+      "ko": "썬더볼트"
+    },
+    "pokemon:317": {
+      "official_form_id": "0317-000",
+      "en": "Swalot",
+      "ko": "꿀꺽몬"
+    },
+    "pokemon:319": {
+      "official_form_id": "0319-000",
+      "en": "Sharpedo",
+      "ko": "샤크니아"
+    },
+    "pokemon:323": {
+      "official_form_id": "0323-000",
+      "en": "Camerupt",
+      "ko": "폭타"
+    },
+    "pokemon:324": {
+      "official_form_id": "0324-000",
+      "en": "Torkoal",
+      "ko": "코터스"
+    },
+    "pokemon:326": {
+      "official_form_id": "0326-000",
+      "en": "Grumpig",
+      "ko": "피그킹"
+    },
+    "pokemon:330": {
+      "official_form_id": "0330-000",
+      "en": "Flygon",
+      "ko": "플라이곤"
+    },
+    "pokemon:334": {
+      "official_form_id": "0334-000",
+      "en": "Altaria",
+      "ko": "파비코리"
+    },
+    "pokemon:335": {
+      "official_form_id": "0335-000",
+      "en": "Zangoose",
+      "ko": "쟝고"
+    },
+    "pokemon:336": {
+      "official_form_id": "0336-000",
+      "en": "Seviper",
+      "ko": "세비퍼"
+    },
+    "pokemon:350": {
+      "official_form_id": "0350-000",
+      "en": "Milotic",
+      "ko": "밀로틱"
+    },
+    "pokemon:351": {
+      "official_form_id": "0351-000",
+      "en": "Castform",
+      "ko": "캐스퐁"
+    },
+    "pokemon:352": {
+      "official_form_id": "0352-000",
+      "en": "Kecleon",
+      "ko": "켈리몬"
+    },
+    "pokemon:354": {
+      "official_form_id": "0354-000",
+      "en": "Banette",
+      "ko": "다크펫"
+    },
+    "pokemon:358": {
+      "official_form_id": "0358-000",
+      "en": "Chimecho",
+      "ko": "치렁"
+    },
+    "pokemon:359": {
+      "official_form_id": "0359-000",
+      "en": "Absol",
+      "ko": "앱솔"
+    },
+    "pokemon:362": {
+      "official_form_id": "0362-000",
+      "en": "Glalie",
+      "ko": "얼음귀신"
+    },
+    "pokemon:373": {
+      "official_form_id": "0373-000",
+      "en": "Salamence",
+      "ko": "보만다"
+    },
+    "pokemon:376": {
+      "official_form_id": "0376-000",
+      "en": "Metagross",
+      "ko": "메타그로스"
+    },
+    "pokemon:377": {
+      "official_form_id": "0377-000",
+      "en": "Regirock",
+      "ko": "레지락"
+    },
+    "pokemon:378": {
+      "official_form_id": "0378-000",
+      "en": "Regice",
+      "ko": "레지아이스"
+    },
+    "pokemon:379": {
+      "official_form_id": "0379-000",
+      "en": "Registeel",
+      "ko": "레지스틸"
+    },
+    "pokemon:380": {
+      "official_form_id": "0380-000",
+      "en": "Latias",
+      "ko": "라티아스"
+    },
+    "pokemon:381": {
+      "official_form_id": "0381-000",
+      "en": "Latios",
+      "ko": "라티오스"
+    },
+    "pokemon:389": {
+      "official_form_id": "0389-000",
+      "en": "Torterra",
+      "ko": "토대부기"
+    },
+    "pokemon:392": {
+      "official_form_id": "0392-000",
+      "en": "Infernape",
+      "ko": "초염몽"
+    },
+    "pokemon:395": {
+      "official_form_id": "0395-000",
+      "en": "Empoleon",
+      "ko": "엠페르트"
+    },
+    "pokemon:398": {
+      "official_form_id": "0398-000",
+      "en": "Staraptor",
+      "ko": "찌르호크"
+    },
+    "pokemon:405": {
+      "official_form_id": "0405-000",
+      "en": "Luxray",
+      "ko": "렌트라"
+    },
+    "pokemon:407": {
+      "official_form_id": "0407-000",
+      "en": "Roserade",
+      "ko": "로즈레이드"
+    },
+    "pokemon:409": {
+      "official_form_id": "0409-000",
+      "en": "Rampardos",
+      "ko": "램펄드"
+    },
+    "pokemon:411": {
+      "official_form_id": "0411-000",
+      "en": "Bastiodon",
+      "ko": "바리톱스"
+    },
+    "pokemon:428": {
+      "official_form_id": "0428-000",
+      "en": "Lopunny",
+      "ko": "이어롭"
+    },
+    "pokemon:442": {
+      "official_form_id": "0442-000",
+      "en": "Spiritomb",
+      "ko": "화강돌"
+    },
+    "pokemon:445": {
+      "official_form_id": "0445-000",
+      "en": "Garchomp",
+      "ko": "한카리아스"
+    },
+    "pokemon:448": {
+      "official_form_id": "0448-000",
+      "en": "Lucario",
+      "ko": "루카리오"
+    },
+    "pokemon:450": {
+      "official_form_id": "0450-000",
+      "en": "Hippowdon",
+      "ko": "하마돈"
+    },
+    "pokemon:454": {
+      "official_form_id": "0454-000",
+      "en": "Toxicroak",
+      "ko": "독개굴"
+    },
+    "pokemon:460": {
+      "official_form_id": "0460-000",
+      "en": "Abomasnow",
+      "ko": "눈설왕"
+    },
+    "pokemon:461": {
+      "official_form_id": "0461-000",
+      "en": "Weavile",
+      "ko": "포푸니라"
+    },
+    "pokemon:464": {
+      "official_form_id": "0464-000",
+      "en": "Rhyperior",
+      "ko": "거대코뿌리"
+    },
+    "pokemon:470": {
+      "official_form_id": "0470-000",
+      "en": "Leafeon",
+      "ko": "리피아"
+    },
+    "pokemon:471": {
+      "official_form_id": "0471-000",
+      "en": "Glaceon",
+      "ko": "글레이시아"
+    },
+    "pokemon:472": {
+      "official_form_id": "0472-000",
+      "en": "Gliscor",
+      "ko": "글라이온"
+    },
+    "pokemon:473": {
+      "official_form_id": "0473-000",
+      "en": "Mamoswine",
+      "ko": "맘모꾸리"
+    },
+    "pokemon:474": {
+      "official_form_id": "0474-000",
+      "en": "Porygon-Z",
+      "ko": "폴리곤Z"
+    },
+    "pokemon:475": {
+      "official_form_id": "0475-000",
+      "en": "Gallade",
+      "ko": "엘레이드"
+    },
+    "pokemon:478": {
+      "official_form_id": "0478-000",
+      "en": "Froslass",
+      "ko": "눈여아"
+    },
+    "pokemon:479": {
+      "official_form_id": "0479-000",
+      "en": "Rotom (Rotom)",
+      "ko": "로토무 (로토무의 모습)"
+    },
+    "pokemon:10008": {
+      "official_form_id": "0479-001",
+      "en": "Rotom (Heat Rotom)",
+      "ko": "로토무 (히트로토무)"
+    },
+    "pokemon:10009": {
+      "official_form_id": "0479-002",
+      "en": "Rotom (Wash Rotom)",
+      "ko": "로토무 (워시로토무)"
+    },
+    "pokemon:10010": {
+      "official_form_id": "0479-003",
+      "en": "Rotom (Frost Rotom)",
+      "ko": "로토무 (프로스트로토무)"
+    },
+    "pokemon:10011": {
+      "official_form_id": "0479-004",
+      "en": "Rotom (Fan Rotom)",
+      "ko": "로토무 (스핀로토무)"
+    },
+    "pokemon:10012": {
+      "official_form_id": "0479-005",
+      "en": "Rotom (Mow Rotom)",
+      "ko": "로토무 (커트로토무)"
+    },
+    "pokemon:485": {
+      "official_form_id": "0485-000",
+      "en": "Heatran",
+      "ko": "히드런"
+    },
+    "pokemon:486": {
+      "official_form_id": "0486-000",
+      "en": "Regigigas",
+      "ko": "레지기가스"
+    },
+    "pokemon:497": {
+      "official_form_id": "0497-000",
+      "en": "Serperior",
+      "ko": "샤로다"
+    },
+    "pokemon:500": {
+      "official_form_id": "0500-000",
+      "en": "Emboar",
+      "ko": "염무왕"
+    },
+    "pokemon:503": {
+      "official_form_id": "0503-000",
+      "en": "Samurott",
+      "ko": "대검귀"
+    },
+    "pokemon:10236": {
+      "official_form_id": "0503-001",
+      "en": "Samurott (Hisuian Form)",
+      "ko": "대검귀 (히스이의 모습)"
+    },
+    "pokemon:505": {
+      "official_form_id": "0505-000",
+      "en": "Watchog",
+      "ko": "보르그"
+    },
+    "pokemon:510": {
+      "official_form_id": "0510-000",
+      "en": "Liepard",
+      "ko": "레파르다스"
+    },
+    "pokemon:512": {
+      "official_form_id": "0512-000",
+      "en": "Simisage",
+      "ko": "야나키"
+    },
+    "pokemon:514": {
+      "official_form_id": "0514-000",
+      "en": "Simisear",
+      "ko": "바오키"
+    },
+    "pokemon:516": {
+      "official_form_id": "0516-000",
+      "en": "Simipour",
+      "ko": "앗차키"
+    },
+    "pokemon:518": {
+      "official_form_id": "0518-000",
+      "en": "Musharna",
+      "ko": "몽얌나"
+    },
+    "pokemon:530": {
+      "official_form_id": "0530-000",
+      "en": "Excadrill",
+      "ko": "몰드류"
+    },
+    "pokemon:531": {
+      "official_form_id": "0531-000",
+      "en": "Audino",
+      "ko": "다부니"
+    },
+    "pokemon:534": {
+      "official_form_id": "0534-000",
+      "en": "Conkeldurr",
+      "ko": "노보청"
+    },
+    "pokemon:545": {
+      "official_form_id": "0545-000",
+      "en": "Scolipede",
+      "ko": "펜드라"
+    },
+    "pokemon:547": {
+      "official_form_id": "0547-000",
+      "en": "Whimsicott",
+      "ko": "엘풍"
+    },
+    "pokemon:553": {
+      "official_form_id": "0553-000",
+      "en": "Krookodile",
+      "ko": "악비아르"
+    },
+    "pokemon:560": {
+      "official_form_id": "0560-000",
+      "en": "Scrafty",
+      "ko": "곤율거니"
+    },
+    "pokemon:563": {
+      "official_form_id": "0563-000",
+      "en": "Cofagrigus",
+      "ko": "데스니칸"
+    },
+    "pokemon:569": {
+      "official_form_id": "0569-000",
+      "en": "Garbodor",
+      "ko": "더스트나"
+    },
+    "pokemon:571": {
+      "official_form_id": "0571-000",
+      "en": "Zoroark",
+      "ko": "조로아크"
+    },
+    "pokemon:10239": {
+      "official_form_id": "0571-001",
+      "en": "Zoroark (Hisuian Form)",
+      "ko": "조로아크 (히스이의 모습)"
+    },
+    "pokemon:579": {
+      "official_form_id": "0579-000",
+      "en": "Reuniclus",
+      "ko": "란쿨루스"
+    },
+    "pokemon:584": {
+      "official_form_id": "0584-000",
+      "en": "Vanilluxe",
+      "ko": "배바닐라"
+    },
+    "pokemon:587": {
+      "official_form_id": "0587-000",
+      "en": "Emolga",
+      "ko": "에몽가"
+    },
+    "pokemon:604": {
+      "official_form_id": "0604-000",
+      "en": "Eelektross",
+      "ko": "저리더프"
+    },
+    "pokemon:609": {
+      "official_form_id": "0609-000",
+      "en": "Chandelure",
+      "ko": "샹델라"
+    },
+    "pokemon:614": {
+      "official_form_id": "0614-000",
+      "en": "Beartic",
+      "ko": "툰베어"
+    },
+    "pokemon:615": {
+      "official_form_id": "0615-000",
+      "en": "Cryogonal",
+      "ko": "프리지오"
+    },
+    "pokemon:618": {
+      "official_form_id": "0618-000",
+      "en": "Stunfisk",
+      "ko": "메더"
+    },
+    "pokemon:10180": {
+      "official_form_id": "0618-001",
+      "en": "Stunfisk (Galarian Form)",
+      "ko": "메더 (가라르의 모습)"
+    },
+    "pokemon:623": {
+      "official_form_id": "0623-000",
+      "en": "Golurk",
+      "ko": "골루그"
+    },
+    "pokemon:635": {
+      "official_form_id": "0635-000",
+      "en": "Hydreigon",
+      "ko": "삼삼드래"
+    },
+    "pokemon:637": {
+      "official_form_id": "0637-000",
+      "en": "Volcarona",
+      "ko": "불카모스"
+    },
+    "pokemon:638": {
+      "official_form_id": "0638-000",
+      "en": "Cobalion",
+      "ko": "코바르온"
+    },
+    "pokemon:639": {
+      "official_form_id": "0639-000",
+      "en": "Terrakion",
+      "ko": "테라키온"
+    },
+    "pokemon:640": {
+      "official_form_id": "0640-000",
+      "en": "Virizion",
+      "ko": "비리디온"
+    },
+    "pokemon:652": {
+      "official_form_id": "0652-000",
+      "en": "Chesnaught",
+      "ko": "브리가론"
+    },
+    "pokemon:655": {
+      "official_form_id": "0655-000",
+      "en": "Delphox",
+      "ko": "마폭시"
+    },
+    "pokemon:658": {
+      "official_form_id": "0658-000",
+      "en": "Greninja",
+      "ko": "개굴닌자"
+    },
+    "pokemon:10116": {
+      "official_form_id": "0658-001",
+      "en": "Greninja (Battle Bond)",
+      "ko": "개굴닌자 (유대변화)"
+    },
+    "pokemon:660": {
+      "official_form_id": "0660-000",
+      "en": "Diggersby",
+      "ko": "파르토"
+    },
+    "pokemon:663": {
+      "official_form_id": "0663-000",
+      "en": "Talonflame",
+      "ko": "파이어로"
+    },
+    "pokemon:666": {
+      "official_form_id": "0666-018",
+      "en": "Vivillon",
+      "ko": "비비용"
+    },
+    "pokemon:668": {
+      "official_form_id": "0668-000",
+      "en": "Pyroar",
+      "ko": "화염레오"
+    },
+    "pokemon:10061": {
+      "official_form_id": "0670-005",
+      "en": "Floette",
+      "ko": "플라엣테"
+    },
+    "pokemon:671": {
+      "official_form_id": "0671-000",
+      "en": "Florges",
+      "ko": "플라제스"
+    },
+    "pokemon:673": {
+      "official_form_id": "0673-000",
+      "en": "Gogoat",
+      "ko": "고고트"
+    },
+    "pokemon:675": {
+      "official_form_id": "0675-000",
+      "en": "Pangoro",
+      "ko": "부란다"
+    },
+    "pokemon:676": {
+      "official_form_id": "0676-000",
+      "en": "Furfrou",
+      "ko": "트리미앙"
+    },
+    "pokemon:678": {
+      "official_form_id": "0678-000",
+      "en": "Meowstic (Male)",
+      "ko": "냐오닉스 (수컷의 모습)"
+    },
+    "pokemon:10025": {
+      "official_form_id": "0678-001",
+      "en": "Meowstic (Female)",
+      "ko": "냐오닉스 (암컷의 모습)"
+    },
+    "pokemon:681": {
+      "official_form_id": "0681-000",
+      "en": "Aegislash",
+      "ko": "킬가르도"
+    },
+    "pokemon:683": {
+      "official_form_id": "0683-000",
+      "en": "Aromatisse",
+      "ko": "프레프티르"
+    },
+    "pokemon:685": {
+      "official_form_id": "0685-000",
+      "en": "Slurpuff",
+      "ko": "나루림"
+    },
+    "pokemon:687": {
+      "official_form_id": "0687-000",
+      "en": "Malamar",
+      "ko": "칼라마네로"
+    },
+    "pokemon:689": {
+      "official_form_id": "0689-000",
+      "en": "Barbaracle",
+      "ko": "거북손데스"
+    },
+    "pokemon:691": {
+      "official_form_id": "0691-000",
+      "en": "Dragalge",
+      "ko": "드래캄"
+    },
+    "pokemon:693": {
+      "official_form_id": "0693-000",
+      "en": "Clawitzer",
+      "ko": "블로스터"
+    },
+    "pokemon:695": {
+      "official_form_id": "0695-000",
+      "en": "Heliolisk",
+      "ko": "일레도리자드"
+    },
+    "pokemon:697": {
+      "official_form_id": "0697-000",
+      "en": "Tyrantrum",
+      "ko": "견고라스"
+    },
+    "pokemon:699": {
+      "official_form_id": "0699-000",
+      "en": "Aurorus",
+      "ko": "아마루르가"
+    },
+    "pokemon:700": {
+      "official_form_id": "0700-000",
+      "en": "Sylveon",
+      "ko": "님피아"
+    },
+    "pokemon:701": {
+      "official_form_id": "0701-000",
+      "en": "Hawlucha",
+      "ko": "루차불"
+    },
+    "pokemon:702": {
+      "official_form_id": "0702-000",
+      "en": "Dedenne",
+      "ko": "데덴네"
+    },
+    "pokemon:706": {
+      "official_form_id": "0706-000",
+      "en": "Goodra",
+      "ko": "미끄래곤"
+    },
+    "pokemon:10242": {
+      "official_form_id": "0706-001",
+      "en": "Goodra (Hisuian Form)",
+      "ko": "미끄래곤 (히스이의 모습)"
+    },
+    "pokemon:707": {
+      "official_form_id": "0707-000",
+      "en": "Klefki",
+      "ko": "클레피"
+    },
+    "pokemon:709": {
+      "official_form_id": "0709-000",
+      "en": "Trevenant",
+      "ko": "대로트"
+    },
+    "pokemon:711": {
+      "official_form_id": "0711-000",
+      "en": "Gourgeist (Medium Variety)",
+      "ko": "펌킨인 (중과종)"
+    },
+    "pokemon:10030": {
+      "official_form_id": "0711-001",
+      "en": "Gourgeist (Small Variety)",
+      "ko": "펌킨인 (소과종)"
+    },
+    "pokemon:10031": {
+      "official_form_id": "0711-002",
+      "en": "Gourgeist (Large Variety)",
+      "ko": "펌킨인 (대과종)"
+    },
+    "pokemon:10032": {
+      "official_form_id": "0711-003",
+      "en": "Gourgeist (Jumbo Variety)",
+      "ko": "펌킨인 (특대과종)"
+    },
+    "pokemon:713": {
+      "official_form_id": "0713-000",
+      "en": "Avalugg",
+      "ko": "크레베이스"
+    },
+    "pokemon:10243": {
+      "official_form_id": "0713-001",
+      "en": "Avalugg (Hisuian Form)",
+      "ko": "크레베이스 (히스이의 모습)"
+    },
+    "pokemon:715": {
+      "official_form_id": "0715-000",
+      "en": "Noivern",
+      "ko": "음번"
+    },
+    "pokemon:724": {
+      "official_form_id": "0724-000",
+      "en": "Decidueye",
+      "ko": "모크나이퍼"
+    },
+    "pokemon:10244": {
+      "official_form_id": "0724-001",
+      "en": "Decidueye (Hisuian Form)",
+      "ko": "모크나이퍼 (히스이의 모습)"
+    },
+    "pokemon:727": {
+      "official_form_id": "0727-000",
+      "en": "Incineroar",
+      "ko": "어흥염"
+    },
+    "pokemon:730": {
+      "official_form_id": "0730-000",
+      "en": "Primarina",
+      "ko": "누리레느"
+    },
+    "pokemon:733": {
+      "official_form_id": "0733-000",
+      "en": "Toucannon",
+      "ko": "왕큰부리"
+    },
+    "pokemon:740": {
+      "official_form_id": "0740-000",
+      "en": "Crabominable",
+      "ko": "모단단게"
+    },
+    "pokemon:745": {
+      "official_form_id": "0745-000",
+      "en": "Lycanroc (Midday Form)",
+      "ko": "루가루암 (한낮의 모습)"
+    },
+    "pokemon:10126": {
+      "official_form_id": "0745-001",
+      "en": "Lycanroc (Midnight Form)",
+      "ko": "루가루암 (한밤중의 모습)"
+    },
+    "pokemon:10152": {
+      "official_form_id": "0745-002",
+      "en": "Lycanroc (Dusk Form)",
+      "ko": "루가루암 (황혼의 모습)"
+    },
+    "pokemon:748": {
+      "official_form_id": "0748-000",
+      "en": "Toxapex",
+      "ko": "더시마사리"
+    },
+    "pokemon:750": {
+      "official_form_id": "0750-000",
+      "en": "Mudsdale",
+      "ko": "만마드"
+    },
+    "pokemon:752": {
+      "official_form_id": "0752-000",
+      "en": "Araquanid",
+      "ko": "깨비물거미"
+    },
+    "pokemon:758": {
+      "official_form_id": "0758-000",
+      "en": "Salazzle",
+      "ko": "염뉴트"
+    },
+    "pokemon:763": {
+      "official_form_id": "0763-000",
+      "en": "Tsareena",
+      "ko": "달코퀸"
+    },
+    "pokemon:765": {
+      "official_form_id": "0765-000",
+      "en": "Oranguru",
+      "ko": "하랑우탄"
+    },
+    "pokemon:766": {
+      "official_form_id": "0766-000",
+      "en": "Passimian",
+      "ko": "내던숭이"
+    },
+    "pokemon:768": {
+      "official_form_id": "0768-000",
+      "en": "Golisopod",
+      "ko": "갑주무사"
+    },
+    "pokemon:778": {
+      "official_form_id": "0778-000",
+      "en": "Mimikyu",
+      "ko": "따라큐"
+    },
+    "pokemon:780": {
+      "official_form_id": "0780-000",
+      "en": "Drampa",
+      "ko": "할비롱"
+    },
+    "pokemon:784": {
+      "official_form_id": "0784-000",
+      "en": "Kommo-o",
+      "ko": "짜랑고우거"
+    },
+    "pokemon:812": {
+      "official_form_id": "0812-000",
+      "en": "Rillaboom",
+      "ko": "고릴타"
+    },
+    "pokemon:815": {
+      "official_form_id": "0815-000",
+      "en": "Cinderace",
+      "ko": "에이스번"
+    },
+    "pokemon:818": {
+      "official_form_id": "0818-000",
+      "en": "Inteleon",
+      "ko": "인텔리레온"
+    },
+    "pokemon:823": {
+      "official_form_id": "0823-000",
+      "en": "Corviknight",
+      "ko": "아머까오"
+    },
+    "pokemon:828": {
+      "official_form_id": "0828-000",
+      "en": "Thievul",
+      "ko": "폭슬라이"
+    },
+    "pokemon:841": {
+      "official_form_id": "0841-000",
+      "en": "Flapple",
+      "ko": "애프룡"
+    },
+    "pokemon:842": {
+      "official_form_id": "0842-000",
+      "en": "Appletun",
+      "ko": "단지래플"
+    },
+    "pokemon:844": {
+      "official_form_id": "0844-000",
+      "en": "Sandaconda",
+      "ko": "사다이사"
+    },
+    "pokemon:849": {
+      "official_form_id": "0849-000",
+      "en": "Toxtricity (Amped Form)",
+      "ko": "스트린더 (하이한 모습)"
+    },
+    "pokemon:10184": {
+      "official_form_id": "0849-001",
+      "en": "Toxtricity (Low Key Form)",
+      "ko": "스트린더 (로우한 모습)"
+    },
+    "pokemon:853": {
+      "official_form_id": "0853-000",
+      "en": "Grapploct",
+      "ko": "케오퍼스"
+    },
+    "pokemon:855": {
+      "official_form_id": "0855-000",
+      "en": "Polteageist",
+      "ko": "포트데스"
+    },
+    "pokemon:858": {
+      "official_form_id": "0858-000",
+      "en": "Hatterene",
+      "ko": "브리무음"
+    },
+    "pokemon:861": {
+      "official_form_id": "0861-000",
+      "en": "Grimmsnarl",
+      "ko": "오롱털"
+    },
+    "pokemon:863": {
+      "official_form_id": "0863-000",
+      "en": "Perrserker",
+      "ko": "나이킹"
+    },
+    "pokemon:865": {
+      "official_form_id": "0865-000",
+      "en": "Sirfetch’d",
+      "ko": "창파나이트"
+    },
+    "pokemon:866": {
+      "official_form_id": "0866-000",
+      "en": "Mr. Rime",
+      "ko": "마임꽁꽁"
+    },
+    "pokemon:867": {
+      "official_form_id": "0867-000",
+      "en": "Runerigus",
+      "ko": "데스판"
+    },
+    "pokemon:869": {
+      "official_form_id": "0869-000",
+      "en": "Alcremie",
+      "ko": "마휘핑"
+    },
+    "pokemon:870": {
+      "official_form_id": "0870-000",
+      "en": "Falinks",
+      "ko": "대여르"
+    },
+    "pokemon:871": {
+      "official_form_id": "0871-000",
+      "en": "Pincurchin",
+      "ko": "찌르성게"
+    },
+    "pokemon:876": {
+      "official_form_id": "0876-000",
+      "en": "Indeedee (Male)",
+      "ko": "에써르 (수컷의 모습)"
+    },
+    "pokemon:10186": {
+      "official_form_id": "0876-001",
+      "en": "Indeedee (Female)",
+      "ko": "에써르 (암컷의 모습)"
+    },
+    "pokemon:877": {
+      "official_form_id": "0877-000",
+      "en": "Morpeko",
+      "ko": "모르페코"
+    },
+    "pokemon:887": {
+      "official_form_id": "0887-000",
+      "en": "Dragapult",
+      "ko": "드래펄트"
+    },
+    "pokemon:894": {
+      "official_form_id": "0894-000",
+      "en": "Regieleki",
+      "ko": "레지에레키"
+    },
+    "pokemon:895": {
+      "official_form_id": "0895-000",
+      "en": "Regidrago",
+      "ko": "레지드래고"
+    },
+    "pokemon:899": {
+      "official_form_id": "0899-000",
+      "en": "Wyrdeer",
+      "ko": "신비록"
+    },
+    "pokemon:900": {
+      "official_form_id": "0900-000",
+      "en": "Kleavor",
+      "ko": "사마자르"
+    },
+    "pokemon:902": {
+      "official_form_id": "0902-000",
+      "en": "Basculegion (Male)",
+      "ko": "대쓰여너 (수컷의 모습)"
+    },
+    "pokemon:10248": {
+      "official_form_id": "0902-001",
+      "en": "Basculegion (Female)",
+      "ko": "대쓰여너 (암컷의 모습)"
+    },
+    "pokemon:903": {
+      "official_form_id": "0903-000",
+      "en": "Sneasler",
+      "ko": "포푸니크"
+    },
+    "pokemon:904": {
+      "official_form_id": "0904-000",
+      "en": "Overqwil",
+      "ko": "장침바루"
+    },
+    "pokemon:908": {
+      "official_form_id": "0908-000",
+      "en": "Meowscarada",
+      "ko": "마스카나"
+    },
+    "pokemon:911": {
+      "official_form_id": "0911-000",
+      "en": "Skeledirge",
+      "ko": "라우드본"
+    },
+    "pokemon:914": {
+      "official_form_id": "0914-000",
+      "en": "Quaquaval",
+      "ko": "웨이니발"
+    },
+    "pokemon:923": {
+      "official_form_id": "0923-000",
+      "en": "Pawmot",
+      "ko": "빠르모트"
+    },
+    "pokemon:925": {
+      "official_form_id": "0925-001",
+      "en": "Maushold",
+      "ko": "파밀리쥐"
+    },
+    "pokemon:930": {
+      "official_form_id": "0930-000",
+      "en": "Arboliva",
+      "ko": "올리르바"
+    },
+    "pokemon:931": {
+      "official_form_id": "0931-000",
+      "en": "Squawkabilly",
+      "ko": "시비꼬"
+    },
+    "pokemon:10261": {
+      "official_form_id": "0931-002",
+      "en": "Squawkabilly",
+      "ko": "시비꼬"
+    },
+    "pokemon:934": {
+      "official_form_id": "0934-000",
+      "en": "Garganacl",
+      "ko": "콜로솔트"
+    },
+    "pokemon:936": {
+      "official_form_id": "0936-000",
+      "en": "Armarouge",
+      "ko": "카디나르마"
+    },
+    "pokemon:937": {
+      "official_form_id": "0937-000",
+      "en": "Ceruledge",
+      "ko": "파라블레이즈"
+    },
+    "pokemon:939": {
+      "official_form_id": "0939-000",
+      "en": "Bellibolt",
+      "ko": "찌리배리"
+    },
+    "pokemon:943": {
+      "official_form_id": "0943-000",
+      "en": "Mabosstiff",
+      "ko": "마피티프"
+    },
+    "pokemon:945": {
+      "official_form_id": "0945-000",
+      "en": "Grafaiai",
+      "ko": "태깅구르"
+    },
+    "pokemon:952": {
+      "official_form_id": "0952-000",
+      "en": "Scovillain",
+      "ko": "스코빌런"
+    },
+    "pokemon:956": {
+      "official_form_id": "0956-000",
+      "en": "Espathra",
+      "ko": "클레스퍼트라"
+    },
+    "pokemon:959": {
+      "official_form_id": "0959-000",
+      "en": "Tinkaton",
+      "ko": "두드리짱"
+    },
+    "pokemon:964": {
+      "official_form_id": "0964-000",
+      "en": "Palafin",
+      "ko": "돌핀맨"
+    },
+    "pokemon:968": {
+      "official_form_id": "0968-000",
+      "en": "Orthworm",
+      "ko": "꿈트렁"
+    },
+    "pokemon:970": {
+      "official_form_id": "0970-000",
+      "en": "Glimmora",
+      "ko": "킬라플로르"
+    },
+    "pokemon:972": {
+      "official_form_id": "0972-000",
+      "en": "Houndstone",
+      "ko": "묘두기"
+    },
+    "pokemon:973": {
+      "official_form_id": "0973-000",
+      "en": "Flamigo",
+      "ko": "꼬이밍고"
+    },
+    "pokemon:977": {
+      "official_form_id": "0977-000",
+      "en": "Dondozo",
+      "ko": "어써러셔"
+    },
+    "pokemon:978": {
+      "official_form_id": "0978-000",
+      "en": "Tatsugiri (Curly Form)",
+      "ko": "싸리용 (젖힌 모습)"
+    },
+    "pokemon:10258": {
+      "official_form_id": "0978-001",
+      "en": "Tatsugiri (Droopy Form)",
+      "ko": "싸리용 (늘어진 모습)"
+    },
+    "pokemon:10259": {
+      "official_form_id": "0978-002",
+      "en": "Tatsugiri (Stretchy Form)",
+      "ko": "싸리용 (뻗은 모습)"
+    },
+    "pokemon:979": {
+      "official_form_id": "0979-000",
+      "en": "Annihilape",
+      "ko": "저승갓숭"
+    },
+    "pokemon:981": {
+      "official_form_id": "0981-000",
+      "en": "Farigiraf",
+      "ko": "키키링"
+    },
+    "pokemon:983": {
+      "official_form_id": "0983-000",
+      "en": "Kingambit",
+      "ko": "대도각참"
+    },
+    "pokemon:998": {
+      "official_form_id": "0998-000",
+      "en": "Baxcalibur",
+      "ko": "드닐레이브"
+    },
+    "pokemon:1000": {
+      "official_form_id": "1000-000",
+      "en": "Gholdengo",
+      "ko": "타부자고"
+    },
+    "pokemon:1013": {
+      "official_form_id": "1013-000",
+      "en": "Sinistcha",
+      "ko": "그우린차"
+    },
+    "pokemon:1018": {
+      "official_form_id": "1018-000",
+      "en": "Archaludon",
+      "ko": "브리두라스"
+    },
+    "pokemon:1019": {
+      "official_form_id": "1019-000",
+      "en": "Hydrapple",
+      "ko": "과미드라"
+    }
+  },
+  "eligible_held_items": [
+    {
+      "en": "Cheri Berry",
+      "ko": "버치열매"
+    },
+    {
+      "en": "Chesto Berry",
+      "ko": "유루열매"
+    },
+    {
+      "en": "Pecha Berry",
+      "ko": "복슝열매"
+    },
+    {
+      "en": "Rawst Berry",
+      "ko": "복분열매"
+    },
+    {
+      "en": "Aspear Berry",
+      "ko": "배리열매"
+    },
+    {
+      "en": "Leppa Berry",
+      "ko": "과사열매"
+    },
+    {
+      "en": "Oran Berry",
+      "ko": "오랭열매"
+    },
+    {
+      "en": "Persim Berry",
+      "ko": "시몬열매"
+    },
+    {
+      "en": "Lum Berry",
+      "ko": "리샘열매"
+    },
+    {
+      "en": "Sitrus Berry",
+      "ko": "자뭉열매"
+    },
+    {
+      "en": "Occa Berry",
+      "ko": "오카열매"
+    },
+    {
+      "en": "Passho Berry",
+      "ko": "꼬시개열매"
+    },
+    {
+      "en": "Wacan Berry",
+      "ko": "초나열매"
+    },
+    {
+      "en": "Rindo Berry",
+      "ko": "린드열매"
+    },
+    {
+      "en": "Yache Berry",
+      "ko": "플카열매"
+    },
+    {
+      "en": "Chople Berry",
+      "ko": "로플열매"
+    },
+    {
+      "en": "Kebia Berry",
+      "ko": "으름열매"
+    },
+    {
+      "en": "Shuca Berry",
+      "ko": "슈캐열매"
+    },
+    {
+      "en": "Coba Berry",
+      "ko": "바코열매"
+    },
+    {
+      "en": "Payapa Berry",
+      "ko": "야파열매"
+    },
+    {
+      "en": "Tanga Berry",
+      "ko": "리체열매"
+    },
+    {
+      "en": "Charti Berry",
+      "ko": "루미열매"
+    },
+    {
+      "en": "Kasib Berry",
+      "ko": "수불열매"
+    },
+    {
+      "en": "Haban Berry",
+      "ko": "하반열매"
+    },
+    {
+      "en": "Colbur Berry",
+      "ko": "마코열매"
+    },
+    {
+      "en": "Babiri Berry",
+      "ko": "바리비열매"
+    },
+    {
+      "en": "Chilan Berry",
+      "ko": "카리열매"
+    },
+    {
+      "en": "Bright Powder",
+      "ko": "반짝가루"
+    },
+    {
+      "en": "White Herb",
+      "ko": "하양허브"
+    },
+    {
+      "en": "Quick Claw",
+      "ko": "선제공격손톱"
+    },
+    {
+      "en": "Mental Herb",
+      "ko": "멘탈허브"
+    },
+    {
+      "en": "Choice Band",
+      "ko": "구애머리띠"
+    },
+    {
+      "en": "King’s Rock",
+      "ko": "왕의징표석"
+    },
+    {
+      "en": "Silver Powder",
+      "ko": "은빛가루"
+    },
+    {
+      "en": "Focus Band",
+      "ko": "기합의머리띠"
+    },
+    {
+      "en": "Scope Lens",
+      "ko": "초점렌즈"
+    },
+    {
+      "en": "Metal Coat",
+      "ko": "금속코트"
+    },
+    {
+      "en": "Leftovers",
+      "ko": "먹다남은음식"
+    },
+    {
+      "en": "Light Ball",
+      "ko": "전기구슬"
+    },
+    {
+      "en": "Soft Sand",
+      "ko": "부드러운모래"
+    },
+    {
+      "en": "Hard Stone",
+      "ko": "딱딱한돌"
+    },
+    {
+      "en": "Miracle Seed",
+      "ko": "기적의씨"
+    },
+    {
+      "en": "Black Glasses",
+      "ko": "검은안경"
+    },
+    {
+      "en": "Black Belt",
+      "ko": "검은띠"
+    },
+    {
+      "en": "Magnet",
+      "ko": "자석"
+    },
+    {
+      "en": "Mystic Water",
+      "ko": "신비의물방울"
+    },
+    {
+      "en": "Sharp Beak",
+      "ko": "예리한부리"
+    },
+    {
+      "en": "Poison Barb",
+      "ko": "독바늘"
+    },
+    {
+      "en": "Never-Melt Ice",
+      "ko": "녹지않는얼음"
+    },
+    {
+      "en": "Spell Tag",
+      "ko": "저주의부적"
+    },
+    {
+      "en": "Twisted Spoon",
+      "ko": "휘어진스푼"
+    },
+    {
+      "en": "Charcoal",
+      "ko": "목탄"
+    },
+    {
+      "en": "Dragon Fang",
+      "ko": "용의이빨"
+    },
+    {
+      "en": "Silk Scarf",
+      "ko": "실크스카프"
+    },
+    {
+      "en": "Shell Bell",
+      "ko": "조개껍질방울"
+    },
+    {
+      "en": "Leek",
+      "ko": "대파"
+    },
+    {
+      "en": "Wide Lens",
+      "ko": "광각렌즈"
+    },
+    {
+      "en": "Muscle Band",
+      "ko": "힘의머리띠"
+    },
+    {
+      "en": "Wise Glasses",
+      "ko": "박식안경"
+    },
+    {
+      "en": "Expert Belt",
+      "ko": "달인의띠"
+    },
+    {
+      "en": "Light Clay",
+      "ko": "빛의점토"
+    },
+    {
+      "en": "Life Orb",
+      "ko": "생명의구슬"
+    },
+    {
+      "en": "Toxic Orb",
+      "ko": "맹독구슬"
+    },
+    {
+      "en": "Flame Orb",
+      "ko": "화염구슬"
+    },
+    {
+      "en": "Focus Sash",
+      "ko": "기합의띠"
+    },
+    {
+      "en": "Zoom Lens",
+      "ko": "포커스렌즈"
+    },
+    {
+      "en": "Metronome",
+      "ko": "메트로놈"
+    },
+    {
+      "en": "Iron Ball",
+      "ko": "검은철구"
+    },
+    {
+      "en": "Icy Rock",
+      "ko": "차가운바위"
+    },
+    {
+      "en": "Smooth Rock",
+      "ko": "보송보송바위"
+    },
+    {
+      "en": "Heat Rock",
+      "ko": "뜨거운바위"
+    },
+    {
+      "en": "Damp Rock",
+      "ko": "축축한바위"
+    },
+    {
+      "en": "Choice Scarf",
+      "ko": "구애스카프"
+    },
+    {
+      "en": "Shed Shell",
+      "ko": "아름다운허물"
+    },
+    {
+      "en": "Big Root",
+      "ko": "큰뿌리"
+    },
+    {
+      "en": "Choice Specs",
+      "ko": "구애안경"
+    },
+    {
+      "en": "Rocky Helmet",
+      "ko": "울퉁불퉁멧"
+    },
+    {
+      "en": "Air Balloon",
+      "ko": "풍선"
+    },
+    {
+      "en": "Red Card",
+      "ko": "레드카드"
+    },
+    {
+      "en": "Binding Band",
+      "ko": "조임밴드"
+    },
+    {
+      "en": "Eject Button",
+      "ko": "탈출버튼"
+    },
+    {
+      "en": "Normal Gem",
+      "ko": "노말주얼"
+    },
+    {
+      "en": "Weakness Policy",
+      "ko": "약점보험"
+    },
+    {
+      "en": "Assault Vest",
+      "ko": "돌격조끼"
+    },
+    {
+      "en": "Gengarite",
+      "ko": "팬텀나이트"
+    },
+    {
+      "en": "Gardevoirite",
+      "ko": "가디안나이트"
+    },
+    {
+      "en": "Ampharosite",
+      "ko": "전룡나이트"
+    },
+    {
+      "en": "Venusaurite",
+      "ko": "이상해꽃나이트"
+    },
+    {
+      "en": "Charizardite X",
+      "ko": "리자몽나이트X"
+    },
+    {
+      "en": "Blastoisinite",
+      "ko": "거북왕나이트"
+    },
+    {
+      "en": "Blazikenite",
+      "ko": "번치코나이트"
+    },
+    {
+      "en": "Medichamite",
+      "ko": "요가램나이트"
+    },
+    {
+      "en": "Houndoominite",
+      "ko": "헬가나이트"
+    },
+    {
+      "en": "Aggronite",
+      "ko": "보스로라나이트"
+    },
+    {
+      "en": "Banettite",
+      "ko": "다크펫나이트"
+    },
+    {
+      "en": "Tyranitarite",
+      "ko": "마기라스나이트"
+    },
+    {
+      "en": "Scizorite",
+      "ko": "핫삼나이트"
+    },
+    {
+      "en": "Pinsirite",
+      "ko": "쁘사이저나이트"
+    },
+    {
+      "en": "Aerodactylite",
+      "ko": "프테라나이트"
+    },
+    {
+      "en": "Lucarionite",
+      "ko": "루카리오나이트"
+    },
+    {
+      "en": "Abomasite",
+      "ko": "눈설왕나이트"
+    },
+    {
+      "en": "Kangaskhanite",
+      "ko": "캥카나이트"
+    },
+    {
+      "en": "Gyaradosite",
+      "ko": "갸라도스나이트"
+    },
+    {
+      "en": "Absolite",
+      "ko": "앱솔나이트"
+    },
+    {
+      "en": "Charizardite Y",
+      "ko": "리자몽나이트Y"
+    },
+    {
+      "en": "Alakazite",
+      "ko": "후디나이트"
+    },
+    {
+      "en": "Heracronite",
+      "ko": "헤라크로스나이트"
+    },
+    {
+      "en": "Mawilite",
+      "ko": "입치트나이트"
+    },
+    {
+      "en": "Manectite",
+      "ko": "썬더볼트나이트"
+    },
+    {
+      "en": "Garchompite",
+      "ko": "한카리아스나이트"
+    },
+    {
+      "en": "Latiasite",
+      "ko": "라티아스나이트"
+    },
+    {
+      "en": "Latiosite",
+      "ko": "라티오스나이트"
+    },
+    {
+      "en": "Roseli Berry",
+      "ko": "로셀열매"
+    },
+    {
+      "en": "Swampertite",
+      "ko": "대짱이나이트"
+    },
+    {
+      "en": "Sceptilite",
+      "ko": "나무킹나이트"
+    },
+    {
+      "en": "Sablenite",
+      "ko": "깜까미나이트"
+    },
+    {
+      "en": "Altarianite",
+      "ko": "파비코리나이트"
+    },
+    {
+      "en": "Galladite",
+      "ko": "엘레이드나이트"
+    },
+    {
+      "en": "Audinite",
+      "ko": "다부니나이트"
+    },
+    {
+      "en": "Metagrossite",
+      "ko": "메타그로스나이트"
+    },
+    {
+      "en": "Sharpedonite",
+      "ko": "샤크니아나이트"
+    },
+    {
+      "en": "Slowbronite",
+      "ko": "야도란나이트"
+    },
+    {
+      "en": "Steelixite",
+      "ko": "강철톤나이트"
+    },
+    {
+      "en": "Pidgeotite",
+      "ko": "피죤투나이트"
+    },
+    {
+      "en": "Glalitite",
+      "ko": "얼음귀신나이트"
+    },
+    {
+      "en": "Cameruptite",
+      "ko": "폭타나이트"
+    },
+    {
+      "en": "Lopunnite",
+      "ko": "이어롭나이트"
+    },
+    {
+      "en": "Salamencite",
+      "ko": "보만다나이트"
+    },
+    {
+      "en": "Beedrillite",
+      "ko": "독침붕나이트"
+    },
+    {
+      "en": "Adrenaline Orb",
+      "ko": "주눅구슬"
+    },
+    {
+      "en": "Terrain Extender",
+      "ko": "그라운드코트"
+    },
+    {
+      "en": "Electric Seed",
+      "ko": "일렉트릭시드"
+    },
+    {
+      "en": "Psychic Seed",
+      "ko": "사이코시드"
+    },
+    {
+      "en": "Misty Seed",
+      "ko": "미스트시드"
+    },
+    {
+      "en": "Grassy Seed",
+      "ko": "그래스시드"
+    },
+    {
+      "en": "Mirror Herb",
+      "ko": "흉내허브"
+    },
+    {
+      "en": "Fairy Feather",
+      "ko": "요정의깃털"
+    },
+    {
+      "en": "Clefablite",
+      "ko": "픽시나이트"
+    },
+    {
+      "en": "Victreebelite",
+      "ko": "우츠보트나이트"
+    },
+    {
+      "en": "Starminite",
+      "ko": "아쿠스타나이트"
+    },
+    {
+      "en": "Dragoninite",
+      "ko": "망나뇽나이트"
+    },
+    {
+      "en": "Meganiumite",
+      "ko": "메가니움나이트"
+    },
+    {
+      "en": "Feraligite",
+      "ko": "장크로다일나이트"
+    },
+    {
+      "en": "Skarmorite",
+      "ko": "무장조나이트"
+    },
+    {
+      "en": "Froslassite",
+      "ko": "눈여아나이트"
+    },
+    {
+      "en": "Heatranite",
+      "ko": "히드런나이트"
+    },
+    {
+      "en": "Emboarite",
+      "ko": "염무왕나이트"
+    },
+    {
+      "en": "Excadrite",
+      "ko": "몰드류나이트"
+    },
+    {
+      "en": "Scolipite",
+      "ko": "펜드라나이트"
+    },
+    {
+      "en": "Scraftinite",
+      "ko": "곤율거니나이트"
+    },
+    {
+      "en": "Eelektrossite",
+      "ko": "저리더프나이트"
+    },
+    {
+      "en": "Chandelurite",
+      "ko": "샹델라나이트"
+    },
+    {
+      "en": "Chesnaughtite",
+      "ko": "브리가론나이트"
+    },
+    {
+      "en": "Delphoxite",
+      "ko": "마폭시나이트"
+    },
+    {
+      "en": "Greninjite",
+      "ko": "개굴닌자나이트"
+    },
+    {
+      "en": "Pyroarite",
+      "ko": "화염레오나이트"
+    },
+    {
+      "en": "Floettite",
+      "ko": "플라엣테나이트"
+    },
+    {
+      "en": "Malamarite",
+      "ko": "칼라마네로나이트"
+    },
+    {
+      "en": "Barbaracite",
+      "ko": "거북손데스나이트"
+    },
+    {
+      "en": "Dragalgite",
+      "ko": "드래캄나이트"
+    },
+    {
+      "en": "Hawluchanite",
+      "ko": "루차불나이트"
+    },
+    {
+      "en": "Drampanite",
+      "ko": "할비롱나이트"
+    },
+    {
+      "en": "Falinksite",
+      "ko": "대여르나이트"
+    },
+    {
+      "en": "Raichunite X",
+      "ko": "라이츄나이트X"
+    },
+    {
+      "en": "Raichunite Y",
+      "ko": "라이츄나이트Y"
+    },
+    {
+      "en": "Chimechite",
+      "ko": "치렁나이트"
+    },
+    {
+      "en": "Absolite Z",
+      "ko": "앱솔나이트Z"
+    },
+    {
+      "en": "Staraptite",
+      "ko": "찌르호크나이트"
+    },
+    {
+      "en": "Garchompite Z",
+      "ko": "한카리아스나이트Z"
+    },
+    {
+      "en": "Lucarionite Z",
+      "ko": "루카리오나이트Z"
+    },
+    {
+      "en": "Golurkite",
+      "ko": "골루그나이트"
+    },
+    {
+      "en": "Meowsticite",
+      "ko": "냐오닉스나이트"
+    },
+    {
+      "en": "Crabominite",
+      "ko": "모단단게나이트"
+    },
+    {
+      "en": "Golisopite",
+      "ko": "갑주무사나이트"
+    },
+    {
+      "en": "Scovillainite",
+      "ko": "스코빌런나이트"
+    },
+    {
+      "en": "Baxcalibrite",
+      "ko": "드닐레이브나이트"
+    },
+    {
+      "en": "Tatsugirinite",
+      "ko": "싸리용나이트"
+    },
+    {
+      "en": "Glimmoranite",
+      "ko": "킬라플로르나이트"
+    }
+  ],
+  "rules": {
+    "formats": [
+      "singles",
+      "doubles"
+    ],
+    "duplicate_held_items_allowed": false,
+    "mega_evolutions_per_battle": 1,
+    "battle_time_seconds": 1200,
+    "player_time_seconds": 420,
+    "turn_time_seconds": 45,
+    "selection_time_seconds": 90,
+    "battle_bond_ability_change_allowed": false
+  },
+  "new_mega_evolutions": [
+    {
+      "pokemon_id": "pokemon:380",
+      "en": "Mega Latias",
+      "ko": "메가라티아스"
+    },
+    {
+      "pokemon_id": "pokemon:381",
+      "en": "Mega Latios",
+      "ko": "메가라티오스"
+    },
+    {
+      "pokemon_id": "pokemon:485",
+      "en": "Mega Heatran",
+      "ko": "메가히드런"
+    },
+    {
+      "pokemon_id": "pokemon:978",
+      "en": "Mega Tatsugiri",
+      "ko": "메가싸리용"
+    }
+  ]
+}

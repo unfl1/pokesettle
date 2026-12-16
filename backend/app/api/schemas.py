@@ -68,7 +68,7 @@ class StatusData(ResponseModel):
     document_chunk_count: int
     retrieval: RetrievalSettings
     missing: list[str]
-    regulation_verification_status: Literal["unknown"]
+    regulation_verification_status: Literal["unknown", "verified"]
 
 
 class SessionData(ResponseModel):
@@ -93,6 +93,10 @@ class PokemonSummary(ResponseModel):
     types: list[str]
     champions_eligibility_status: Literal["unknown", "eligible", "ineligible"]
     scope: str
+
+
+class PokemonPage(Page[PokemonSummary]):
+    regulation_ids: list[str]
 
 
 class AbilityDetail(ResponseModel):

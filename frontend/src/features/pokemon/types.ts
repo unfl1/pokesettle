@@ -22,6 +22,9 @@ export interface PokemonSummary {
   championsEligibilityStatus: 'unknown' | 'eligible' | 'ineligible';
   scope: string;
 }
+export interface PokemonPage extends Page<PokemonSummary> {
+  regulationIds?: string[];
+}
 export type StatName =
   | 'hp'
   | 'attack'
@@ -37,6 +40,7 @@ export interface PokemonDetail extends PokemonSummary {
     sources: { sourceUrl: string; collectedAt: string; licence?: string; licenceUrl?: string }[];
   } | null;
   speciesId: number;
+  eligibleRegulations?: string[] | null;
   nameSources?: { sourceUrl: string; collectedAt: string; contentHash: string }[];
   nameLicenceUrl?: string | null;
   baseStats: Record<StatName, number>;

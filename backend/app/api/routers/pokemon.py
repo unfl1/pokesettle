@@ -9,10 +9,7 @@ from backend.app.api.dependencies import (
 )
 from backend.app.api.jobs import submit
 from backend.app.api.responses import error_responses, ok
-from backend.app.api.validation import (
-    ensure_ready,
-    regulations,
-)
+from backend.app.api.validation import check_regulation, ensure_ready
 from backend.app.battle.engine import BattleEngine
 from backend.app.core.errors import ServiceError
 from backend.app.core.usage import request_subjects
@@ -29,7 +26,7 @@ router = APIRouter(tags=["pokemon"], responses=error_responses(404))
 @router.get(
     "/pokemon",
     status_code=200,
-    response_model=schemas.Envelope[schemas.Page[schemas.PokemonSummary]],
+    response_model=schemas.Envelope[schemas.PokemonPage],
     response_model_exclude_unset=True,
 )
 def pokemon_list(
@@ -43,14 +40,12 @@ def pokemon_list(
     limit: int = Query(20, ge=1, le=100),
     offset: int = Query(0, ge=0),
     *,
-    settings: SettingsDep,
     catalog: CatalogDep,
 ):
     allowed = {"q", "type", "regulationId", "eligibilityStatus", "limit", "offset"}
     if set(request.query_params) - allowed:
         raise ServiceError("INVALID_INPUT", "지원하지 않는 필터입니다.", 422)
-    if regulation_id and regulation_id not in {r["regulation_id"] for r in regulations(settings)}:
-        raise ServiceError("UNKNOWN_REGULATION", "등록되지 않은 규칙입니다.", 422)
+    check_regulation(regulation_id, catalog)
     items = list(catalog.items.values())
     if q:
         items = [
@@ -87,7 +82,10 @@ def pokemon_list(
         }
         for p in items[offset : offset + limit]
     ]
-    return ok(request, {"items": summaries, "total": len(items), "limit": limit, "offset": offset})
+    return ok(request, {
+        "items": summaries, "total": len(items), "limit": limit, "offset": offset,
+        "regulation_ids": list(catalog.regulations),
+    })
 
 
 @router.get(
@@ -120,10 +118,7 @@ def discovery(
     settings: SettingsDep,
     service: ServiceDep,
 ):
-    if body.regulation_id and body.regulation_id not in {
-        r["regulation_id"] for r in regulations(settings)
-    }:
-        raise ServiceError("UNKNOWN_REGULATION", "등록되지 않은 규칙입니다.", 422)
+    check_regulation(body.regulation_id, service.catalog)
     ensure_ready(service, settings)
     guard = request.app.state.usage
     return ok(
@@ -135,7 +130,7 @@ def discovery(
                 guard.begin(request_subjects(request, session_id, settings))
             ),
         ),
-        warnings=["일반 도감 속성으로 검증한 결과이며 Champions 적격성을 뜻하지 않습니다."],
+        warnings=[] if body.regulation_id else ["일반 도감 속성으로 검증한 결과이며 Champions 적격성을 뜻하지 않습니다."],
     )
 
 

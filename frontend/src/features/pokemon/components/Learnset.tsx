@@ -10,7 +10,7 @@ export default function Learnset({ pokemon, locale, dictionary }: { pokemon: Pic
   const t = createTranslator(dictionary);
   const learnset = pokemon.learnset;
   if (!learnset) return <div id="pokemon-learnset" className="scroll-mt-28 mt-4 mb-4 text-[14px]" data-testid="pokemon-learnset"><h3 className="font-medium mb-2">{t('배울 수 있는 기술')}</h3><p className="text-muted">{t('이 포켓몬의 버전별 기술 습득 자료가 아직 등록되지 않았습니다.')}</p></div>;
-  const methodLabels: Record<string, string> = { 'level-up': t('레벨업'), machine: t('기술머신·비전머신'), egg: t('알 기술'), tutor: t('기술 가르침'), train: t('트레이닝') };
+  const methodLabels: Record<string, string> = { 'level-up': t('레벨업'), machine: t('기술머신·비전머신'), egg: t('알 기술'), tutor: t('기술 가르침'), train: t('트레이닝'), 'official-patch': t('공식 패치 · 습득 방법 미확인') };
   const types = [...Object.keys(typeLabels), 'unknown', ...new Set(learnset.moves.map(move => move.type).filter((type): type is string => !!type && !(type in typeLabels)))];
   const statLabels: Record<string, string> = { attack: t('공격'), defense: t('방어'), 'special-attack': t('특공'), 'special-defense': t('특방'), speed: t('스피드'), accuracy: t('명중률'), evasion: t('회피율') };
   function effectFor(move: NonNullable<PokemonDetail['learnset']>['moves'][number]) {

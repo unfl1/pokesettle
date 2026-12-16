@@ -74,7 +74,7 @@ def test_localized_ability_names_preserve_source_identifiers():
     )
 
 
-def test_champions_balance_notice_is_separate_from_the_learnset_snapshot():
+def test_champions_balance_updates_profile_without_rewriting_other_game_references():
     from backend.app.api.schemas import PokemonDetail
     from backend.app.catalog import Catalog
     from backend.app.core.config import ROOT
@@ -84,13 +84,46 @@ def test_champions_balance_notice_is_separate_from_the_learnset_snapshot():
     notice = profile.champions_balance_notice
     assert notice.maintenance_date == "2026-12-02"
     assert notice.source_url.endswith("/en/page/877.html")
-    assert "95%" in notice.summaries[0]["ko"] and "20%" in notice.summaries[0]["ko"]
-    assert "날개쉬기" in notice.summaries[1]["ko"]
+    assert any("95%" in row["ko"] and "20%" in row["ko"] for row in notice.summaries)
     moves = {move.name_en: move for move in profile.learnset.moves}
-    assert moves["rock-slide"].accuracy == 90
-    assert moves["rock-slide"].effect_meta.flinch_chance == 30
-    assert "roost" not in moves
-    assert "champions_balance_notice" not in catalog.profile("pokemon:25")
+    assert moves["rock-slide"].accuracy == 95
+    assert moves["rock-slide"].effect_meta.flinch_chance == 20
+    assert moves["roost"].method == "official-patch"
+    assert catalog.move_details["rock-slide"]["accuracy"] == 90
+    heatran = catalog.profile("pokemon:485")
+    assert heatran["learnset"]["version_group"] == "scarlet-violet"
+    assert any(move["accuracy"] == 90 for move in heatran["learnset"]["moves"] if move["name_en"] == "rock-slide")
+
+
+def test_official_patch_covers_all_announced_changes():
+    from collections import Counter
+
+    from backend.app.catalog import Catalog
+    from backend.app.core.config import ROOT
+    from backend.app.data_preparation.champions_balance import patched_move
+
+    catalog = Catalog(ROOT / "data/pokemon.json")
+    assert {
+        slug: patched_move(catalog.move_details[slug], catalog.balance_moves)["accuracy"]
+        for slug in catalog.balance_moves
+    } == {"screech": 100, "rock-slide": 95, "steel-wing": 100, "metal-sound": 100, "frost-breath": 100}
+    updates = catalog.balance_notice["updates"]
+    assert Counter(row["learns"] for row in updates if "learns" in row) == {
+        "psych-up": 22, "slack-off": 1, "roost": 2, "tailwind": 1, "wonder-room": 1, "play-rough": 7,
+    }
+    for row in updates:
+        if "learns" in row:
+            learnset = catalog.profile(row["pokemon_id"])["learnset"]
+            assert any(
+                move["name_en"] == row["learns"] and move["method"] == "official-patch"
+                for move in learnset["moves"]
+            )
+    mr_mime = catalog.profile("pokemon:122")["learnset"]
+    assert mr_mime["version_group"] == catalog.details["pokemon"]["pokemon:122"]["version_group"]
+    assert any(move["name_en"] == "psych-up" and move["method"] == "official-patch" for move in mr_mime["moves"])
+    for pokemon_id, ability in [("pokemon:485", "Flash Fire"), ("pokemon:884", "Stalwart")]:
+        notice = catalog.profile(pokemon_id)["champions_balance_notice"]
+        assert any(ability in row["en"] for row in notice["summaries"])
 
 
 def test_profile_localizes_reference_data_without_changing_identifiers():

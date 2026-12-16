@@ -9,9 +9,9 @@ export default function PokemonDataNotes({ pokemon, locale, dictionary, descript
   const t = createTranslator(dictionary);
   return <aside className="page-data-notes mt-7 pt-4 border-t border-line text-muted text-[12px] leading-[1.8] min-w-0 [&_a]:text-muted [&_a]:underline [&_a]:underline-offset-[3px] [&_a_>_svg]:inline-block [&_a_>_svg]:align-middle pokedex-data-notes col-start-2 [align-self:end] max-tablet:col-start-1" aria-label={t('출처 및 이용 안내')}>
     <ul className="page-data-explanations grid gap-1.5 m-0 pl-4 list-disc [&_>_li]:min-w-0 [&_>_li]:wrap-anywhere [&_+_.page-data-row]:mt-3">
-      <li>{t('Champions 적격성 미확인')}</li>
+      <li>{pokemon.eligibleRegulations?.includes('M-D') ? t('M-D 참가 가능') : pokemon.eligibleRegulations ? t('M-D 직접 참가 명단에 없음') : t('Champions 적격성 미확인')}</li>
       <li>{t('포켓몬 내 최댓값 기준 · 실전 능력치와 다름')}</li>
-      {pokemon.learnset && <li>{t('기준 버전:')} {pokemon.learnset.versionGroup} {t('· Champions 습득 여부 미확인')}</li>}
+      {pokemon.learnset && <li>{t('기준 버전:')} {pokemon.learnset.versionGroup} {t('· 전체 Champions 습득 목록 미검증')}</li>}
       {descriptionVersion && <li>{t('원본 게임:')} {descriptionVersion}</li>}
       {!pokemon.descriptions?.[locale] && locale !== 'ko' && (pokemon.description || pokemon.descriptions?.en) && <li>{t('선택한 언어의 설명이 없어 수집된 원문을 표시해요.')}</li>}
       {pokemon.formIdentifier && <li>{t('별도 폼:')} {pokemon.formIdentifier} {t('· 종 도감 번호 #')} {pokemon.speciesId}</li>}

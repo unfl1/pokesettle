@@ -2,7 +2,7 @@ from fastapi import APIRouter, Query, Request
 from fastapi.responses import Response
 
 from backend.app.api import schemas
-from backend.app.api.dependencies import CatalogDep, ServiceDep, SessionDep, SettingsDep, StoreDep
+from backend.app.api.dependencies import CatalogDep, ServiceDep, SessionDep, StoreDep
 from backend.app.api.responses import error_responses, ok
 from backend.app.api.validation import check_scope
 from backend.app.schemas import ConversationRequest
@@ -22,10 +22,9 @@ def new_conversation(
     *,
     store: StoreDep,
     session_id: SessionDep,
-    settings: SettingsDep,
     service: ServiceDep,
 ):
-    check_scope(body, service, settings)
+    check_scope(body, service)
     identifier = store.conversation(session_id, body.pokemon_id, body.regulation_id)
     return ok(
         request,

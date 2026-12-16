@@ -1,4 +1,4 @@
-"""Official Champions balance announcements, kept apart from catalog snapshots."""
+"""Verified Pokémon Champions balance changes layered over reference data."""
 
 import json
 import re
@@ -9,17 +9,25 @@ def load_balance_notice(data_dir):
     return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
 
 
+def mentions(question, aliases):
+    return any(
+        re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", question, re.I)
+        for alias in aliases
+    )
+
+
 def matching_updates(notice, question, pokemon_id):
     if not notice:
         return []
-    return [
+    if mentions(question, ("밸런스 패치", "밸런스 조정", "balance patch", "balance changes", "バランス調整", "平衡调整", "2026-12-02", "12월 2일 패치", "1.3.0")):
+        return notice["updates"]
+    species_updates = [update for update in notice["updates"] if update.get("pokemon_id") == pokemon_id] if pokemon_id else []
+    matching = [
         update for update in notice["updates"]
-        if (pokemon_id is not None and update.get("pokemon_id") == pokemon_id)
-        or any(
-            re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", question, re.I)
-            for alias in update["aliases"]
-        )
+        if mentions(question, update["aliases"])
+        and (not pokemon_id or not update.get("pokemon_id") or update["pokemon_id"] == pokemon_id)
     ]
+    return matching or species_updates
 
 
 def balance_evidence(notice, updates):
@@ -35,23 +43,62 @@ def balance_evidence(notice, updates):
         "game": "champions",
         "verification_status": "verified",
         "text": (
-            f"Official balance changes scheduled during maintenance on {notice['maintenance_date']}, "
-            "for all Pokémon Champions regulations. Values to the left of the arrow are pre-patch; "
-            "values to the right and newly available moves apply after the patch. "
-            "This announcement does not confirm maintenance completion, a specific move acquisition method, "
-            "or any species' ranked eligibility.\n"
-            + "\n".join(" / ".join(update["summary"].values()) for update in updates)
+            f"Version 1.3.0 implemented these changes on {notice['maintenance_date']} "
+            f"(Korea time) in all Pokémon Champions regulations. Release confirmation: {notice['release_source_url']}. "
+            "Values to the left of each arrow are pre-patch. Move acquisition methods and ranked "
+            "eligibility require separate evidence.\n"
+            + "\n".join(update["summary"]["en"] for update in updates)
         ),
     }]
 
 
-def profile_balance_notice(notice, pokemon_id, learnset):
+def patched_learnset(notice, pokemon_id, detail, move_details):
+    if not notice:
+        return detail
+    additions = [
+        move_details[update["learns"]]["name_ko"] or update["learns"]
+        for update in notice["updates"]
+        if update.get("pokemon_id") == pokemon_id and update.get("learns")
+    ]
+    if not additions:
+        return detail
+    detail = detail or {"version_group": "champions", "moves": []}
+    existing = {
+        (move_details[move["name"]]["name"], move["method"])
+        for move in detail["moves"] if move["name"] in move_details
+    }
+    return {
+        **detail,
+        "moves": [
+            *detail["moves"],
+            *[
+                {"name": name, "method": "official-patch", "level": 0}
+                for name in additions if (move_details[name]["name"], "official-patch") not in existing
+            ],
+        ],
+    }
+
+
+def patched_move(move, updates):
+    if not move:
+        return move
+    change = updates.get(move["name"])
+    if not change:
+        return move
+    result = {**move, "accuracy": change["accuracy"]}
+    if "flinch_chance" in change:
+        result["effect_meta"] = {**(move.get("effect_meta") or {}), "flinch_chance": change["flinch_chance"]}
+    return result
+
+
+def profile_balance_notice(notice, pokemon_id, learnset, abilities):
     if not notice:
         return None
     move_slugs = {move["name_en"] for move in learnset["moves"]} if learnset else set()
     summaries = [
         update["summary"] for update in notice["updates"]
         if update.get("pokemon_id") == pokemon_id
+        or update.get("ability_slug") in abilities
         or (
             learnset
             and learnset["version_group"] == "champions"

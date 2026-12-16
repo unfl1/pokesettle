@@ -39,6 +39,29 @@ def test_api_end_to_end_jobs_idempotency_and_camel_case(setup):
         assert client.get("/api/regulations").status_code == 200
 
 
+def test_official_md_regulation_and_pokedex_filter(setup):
+    from backend.app.catalog import Catalog
+    from backend.app.core.config import ROOT
+
+    catalog = Catalog(ROOT / "data/pokemon.json")
+    setup.service.catalog = catalog
+    settings = replace(setup.settings, data_dir=ROOT / "data")
+    with TestClient(create_app(settings, service=setup.service)) as client:
+        regulation, = client.get("/api/regulations").json()["data"]["items"]
+        assert regulation["regulationId"] == "M-D"
+        assert len(regulation["eligiblePokemon"]) == 288
+        assert len(regulation["eligibleHeldItems"]) == 178
+        assert regulation["rules"]["duplicateHeldItemsAllowed"] is False
+        assert regulation["rules"]["megaEvolutionsPerBattle"] == 1
+        page = client.get("/api/pokemon?regulationId=M-D&limit=1")
+        assert page.status_code == 200
+        assert page.json()["data"]["total"] == 288
+        for pokemon_id, expected in [("pokemon:485", ["M-D"]), ("pokemon:10116", ["M-D"]), ("pokemon:150", []), ("pokemon:10311", [])]:
+            profile = client.get(f"/api/pokemon/{pokemon_id}").json()["data"]
+            assert profile["eligibleRegulations"] == expected
+        assert client.get("/api/pokemon?regulationId=M-C").json()["error"]["code"] == "UNKNOWN_REGULATION"
+
+
 def test_api_keys_empty_index_input_origin_and_safe_errors(setup):
     settings = replace(setup.settings, api_key="", chat_model="")
     with TestClient(create_app(settings, service=setup.service)) as client:

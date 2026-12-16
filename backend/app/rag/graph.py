@@ -25,7 +25,7 @@ class RagState(TypedDict, total=False):
     regulation_id: str | None
     history: list
     evidence: list
-    balance_evidence: list
+    official_evidence: list
     context_pokemon_ids: list[str]
     battle_context: dict | None
     result: dict
@@ -235,7 +235,7 @@ def build_graph(vector_store, model, stage=lambda _: None):
                 }
             ]
         combined, seen = [], set()
-        official = state.get("balance_evidence", [])
+        official = state.get("official_evidence", [])
         # Keep the calculation available to the server's battle answer.
         prioritized = [*calculations, *official, *metadata] if official else [*metadata, *calculations]
         for item in [*prioritized, *documents]:

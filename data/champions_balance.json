@@ -1,30 +1,882 @@
 {
   "document_id": "pokemon-champions:balance:877",
   "source_url": "https://champions-news.pokemon-home.com/en/page/877.html",
-  "collected_at": "2026-11-25",
+  "collected_at": "2026-12-16",
   "maintenance_date": "2026-12-02",
   "updates": [
     {
-      "id": "rock-slide",
-      "move_slug": "rock-slide",
-      "aliases": ["스톤샤워", "Rock Slide", "rock-slide", "いわなだれ", "岩崩"],
+      "id": "screech",
+      "move_slug": "screech",
+      "aliases": [
+        "screech",
+        "싫은소리",
+        "Screech",
+        "いやなおと",
+        "刺耳声"
+      ],
+      "accuracy": 100,
       "summary": {
-        "ko": "스톤샤워 명중률 90% → 95%, 풀죽음 확률 30% → 20%",
-        "en": "Rock Slide accuracy 90% → 95%, flinch chance 30% → 20%",
-        "ja": "いわなだれの命中率 90% → 95%、ひるむ確率 30% → 20%",
-        "zh": "岩崩命中率 90% → 95%，畏缩概率 30% → 20%"
+        "ko": "싫은소리 명중률 85% → 100%",
+        "en": "Screech accuracy 85% → 100%",
+        "ja": "いやなおと 命中率 85% → 100%",
+        "zh": "刺耳声 命中率 85% → 100%"
       }
     },
     {
-      "id": "hydreigon-roost",
-      "pokemon_id": "pokemon:635",
-      "aliases": ["삼삼드래", "Hydreigon", "サザンドラ", "三首恶龙", "三首惡龍"],
+      "id": "rock-slide",
+      "move_slug": "rock-slide",
+      "aliases": [
+        "rock-slide",
+        "스톤샤워",
+        "Rock Slide",
+        "いわなだれ",
+        "岩崩"
+      ],
+      "accuracy": 95,
       "summary": {
-        "ko": "삼삼드래가 날개쉬기를 배울 수 있게 됨",
+        "ko": "스톤샤워 명중률 90% → 95%, 풀죽음 확률 30% → 20%",
+        "en": "Rock Slide accuracy 90% → 95%, flinch chance 30% → 20%",
+        "ja": "いわなだれ 命中率 90% → 95%, ひるむ確率 30% → 20%",
+        "zh": "岩崩 命中率 90% → 95%, 畏缩概率 30% → 20%"
+      },
+      "flinch_chance": 20
+    },
+    {
+      "id": "steel-wing",
+      "move_slug": "steel-wing",
+      "aliases": [
+        "steel-wing",
+        "강철날개",
+        "Steel Wing",
+        "はがねのつばさ",
+        "钢翼"
+      ],
+      "accuracy": 100,
+      "summary": {
+        "ko": "강철날개 명중률 90% → 100%",
+        "en": "Steel Wing accuracy 90% → 100%",
+        "ja": "はがねのつばさ 命中率 90% → 100%",
+        "zh": "钢翼 命中率 90% → 100%"
+      }
+    },
+    {
+      "id": "metal-sound",
+      "move_slug": "metal-sound",
+      "aliases": [
+        "metal-sound",
+        "금속음",
+        "Metal Sound",
+        "きんぞくおん",
+        "金属音"
+      ],
+      "accuracy": 100,
+      "summary": {
+        "ko": "금속음 명중률 85% → 100%",
+        "en": "Metal Sound accuracy 85% → 100%",
+        "ja": "きんぞくおん 命中率 85% → 100%",
+        "zh": "金属音 命中率 85% → 100%"
+      }
+    },
+    {
+      "id": "frost-breath",
+      "move_slug": "frost-breath",
+      "aliases": [
+        "frost-breath",
+        "얼음숨결",
+        "Frost Breath",
+        "こおりのいぶき",
+        "冰息"
+      ],
+      "accuracy": 100,
+      "summary": {
+        "ko": "얼음숨결 명중률 90% → 100%",
+        "en": "Frost Breath accuracy 90% → 100%",
+        "ja": "こおりのいぶき 命中率 90% → 100%",
+        "zh": "冰息 命中率 90% → 100%"
+      }
+    },
+    {
+      "id": "65-psych-up",
+      "pokemon_id": "pokemon:65",
+      "learns": "psych-up",
+      "aliases": [
+        "후딘",
+        "Alakazam",
+        "フーディン",
+        "胡地",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "후딘에 자기암시 습득 추가",
+        "en": "Alakazam gains access to Psych Up",
+        "ja": "フーディンがじこあんじを覚えられるように変更",
+        "zh": "胡地可以学会自我暗示"
+      }
+    },
+    {
+      "id": "121-psych-up",
+      "pokemon_id": "pokemon:121",
+      "learns": "psych-up",
+      "aliases": [
+        "아쿠스타",
+        "Starmie",
+        "スターミー",
+        "宝石海星",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "아쿠스타에 자기암시 습득 추가",
+        "en": "Starmie gains access to Psych Up",
+        "ja": "スターミーがじこあんじを覚えられるように変更",
+        "zh": "宝石海星可以学会自我暗示"
+      }
+    },
+    {
+      "id": "122-psych-up",
+      "pokemon_id": "pokemon:122",
+      "learns": "psych-up",
+      "aliases": [
+        "마임맨",
+        "Mr. Mime",
+        "バリヤード",
+        "魔墙人偶",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "마임맨에 자기암시 습득 추가",
+        "en": "Mr. Mime gains access to Psych Up",
+        "ja": "バリヤードがじこあんじを覚えられるように変更",
+        "zh": "魔墙人偶可以学会自我暗示"
+      }
+    },
+    {
+      "id": "303-psych-up",
+      "pokemon_id": "pokemon:303",
+      "learns": "psych-up",
+      "aliases": [
+        "입치트",
+        "Mawile",
+        "クチート",
+        "大嘴娃",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "입치트에 자기암시 습득 추가",
+        "en": "Mawile gains access to Psych Up",
+        "ja": "クチートがじこあんじを覚えられるように変更",
+        "zh": "大嘴娃可以学会自我暗示"
+      }
+    },
+    {
+      "id": "334-psych-up",
+      "pokemon_id": "pokemon:334",
+      "learns": "psych-up",
+      "aliases": [
+        "파비코리",
+        "Altaria",
+        "チルタリス",
+        "七夕青鸟",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "파비코리에 자기암시 습득 추가",
+        "en": "Altaria gains access to Psych Up",
+        "ja": "チルタリスがじこあんじを覚えられるように変更",
+        "zh": "七夕青鸟可以学会自我暗示"
+      }
+    },
+    {
+      "id": "351-psych-up",
+      "pokemon_id": "pokemon:351",
+      "learns": "psych-up",
+      "aliases": [
+        "캐스퐁",
+        "Castform",
+        "ポワルン",
+        "飘浮泡泡",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "캐스퐁에 자기암시 습득 추가",
+        "en": "Castform gains access to Psych Up",
+        "ja": "ポワルンがじこあんじを覚えられるように変更",
+        "zh": "飘浮泡泡可以学会自我暗示"
+      }
+    },
+    {
+      "id": "359-psych-up",
+      "pokemon_id": "pokemon:359",
+      "learns": "psych-up",
+      "aliases": [
+        "앱솔",
+        "Absol",
+        "アブソル",
+        "阿勃梭鲁",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "앱솔에 자기암시 습득 추가",
+        "en": "Absol gains access to Psych Up",
+        "ja": "アブソルがじこあんじを覚えられるように変更",
+        "zh": "阿勃梭鲁可以学会自我暗示"
+      }
+    },
+    {
+      "id": "407-psych-up",
+      "pokemon_id": "pokemon:407",
+      "learns": "psych-up",
+      "aliases": [
+        "로즈레이드",
+        "Roserade",
+        "ロズレイド",
+        "罗丝雷朵",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로즈레이드에 자기암시 습득 추가",
+        "en": "Roserade gains access to Psych Up",
+        "ja": "ロズレイドがじこあんじを覚えられるように変更",
+        "zh": "罗丝雷朵可以学会自我暗示"
+      }
+    },
+    {
+      "id": "461-psych-up",
+      "pokemon_id": "pokemon:461",
+      "learns": "psych-up",
+      "aliases": [
+        "포푸니라",
+        "Weavile",
+        "マニューラ",
+        "玛狃拉",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "포푸니라에 자기암시 습득 추가",
+        "en": "Weavile gains access to Psych Up",
+        "ja": "マニューラがじこあんじを覚えられるように変更",
+        "zh": "玛狃拉可以学会自我暗示"
+      }
+    },
+    {
+      "id": "479-psych-up",
+      "pokemon_id": "pokemon:479",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무",
+        "Rotom",
+        "ロトム",
+        "洛托姆",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무에 자기암시 습득 추가",
+        "en": "Rotom gains access to Psych Up",
+        "ja": "ロトムがじこあんじを覚えられるように変更",
+        "zh": "洛托姆可以学会自我暗示"
+      }
+    },
+    {
+      "id": "10008-psych-up",
+      "pokemon_id": "pokemon:10008",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무 (히트로토무)",
+        "Heat Rotom",
+        "ロトム (ヒートロトム)",
+        "洛托姆 (加热洛托姆)",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무 (히트로토무)에 자기암시 습득 추가",
+        "en": "Heat Rotom gains access to Psych Up",
+        "ja": "ロトム (ヒートロトム)がじこあんじを覚えられるように変更",
+        "zh": "洛托姆 (加热洛托姆)可以学会自我暗示"
+      }
+    },
+    {
+      "id": "10009-psych-up",
+      "pokemon_id": "pokemon:10009",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무 (워시로토무)",
+        "Wash Rotom",
+        "ロトム (ウォッシュロトム)",
+        "洛托姆 (清洗洛托姆)",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무 (워시로토무)에 자기암시 습득 추가",
+        "en": "Wash Rotom gains access to Psych Up",
+        "ja": "ロトム (ウォッシュロトム)がじこあんじを覚えられるように変更",
+        "zh": "洛托姆 (清洗洛托姆)可以学会自我暗示"
+      }
+    },
+    {
+      "id": "10010-psych-up",
+      "pokemon_id": "pokemon:10010",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무 (프로스트로토무)",
+        "Frost Rotom",
+        "ロトム (フロストロトム)",
+        "洛托姆 (结冰洛托姆)",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무 (프로스트로토무)에 자기암시 습득 추가",
+        "en": "Frost Rotom gains access to Psych Up",
+        "ja": "ロトム (フロストロトム)がじこあんじを覚えられるように変更",
+        "zh": "洛托姆 (结冰洛托姆)可以学会自我暗示"
+      }
+    },
+    {
+      "id": "10011-psych-up",
+      "pokemon_id": "pokemon:10011",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무 (스핀로토무)",
+        "Fan Rotom",
+        "ロトム (スピンロトム)",
+        "洛托姆 (旋转洛托姆)",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무 (스핀로토무)에 자기암시 습득 추가",
+        "en": "Fan Rotom gains access to Psych Up",
+        "ja": "ロトム (スピンロトム)がじこあんじを覚えられるように変更",
+        "zh": "洛托姆 (旋转洛托姆)可以学会自我暗示"
+      }
+    },
+    {
+      "id": "10012-psych-up",
+      "pokemon_id": "pokemon:10012",
+      "learns": "psych-up",
+      "aliases": [
+        "로토무 (커트로토무)",
+        "Mow Rotom",
+        "ロトム (カットロトム)",
+        "洛托姆 (切割洛托姆)",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "로토무 (커트로토무)에 자기암시 습득 추가",
+        "en": "Mow Rotom gains access to Psych Up",
+        "ja": "ロトム (カットロトム)がじこあんじを覚えられるように変更",
+        "zh": "洛托姆 (切割洛托姆)可以学会自我暗示"
+      }
+    },
+    {
+      "id": "510-psych-up",
+      "pokemon_id": "pokemon:510",
+      "learns": "psych-up",
+      "aliases": [
+        "레파르다스",
+        "Liepard",
+        "レパルダス",
+        "酷豹",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "레파르다스에 자기암시 습득 추가",
+        "en": "Liepard gains access to Psych Up",
+        "ja": "レパルダスがじこあんじを覚えられるように変更",
+        "zh": "酷豹可以学会自我暗示"
+      }
+    },
+    {
+      "id": "518-psych-up",
+      "pokemon_id": "pokemon:518",
+      "learns": "psych-up",
+      "aliases": [
+        "몽얌나",
+        "Musharna",
+        "ムシャーナ",
+        "梦梦蚀",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "몽얌나에 자기암시 습득 추가",
+        "en": "Musharna gains access to Psych Up",
+        "ja": "ムシャーナがじこあんじを覚えられるように変更",
+        "zh": "梦梦蚀可以学会自我暗示"
+      }
+    },
+    {
+      "id": "531-psych-up",
+      "pokemon_id": "pokemon:531",
+      "learns": "psych-up",
+      "aliases": [
+        "다부니",
+        "Audino",
+        "タブンネ",
+        "差不多娃娃",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "다부니에 자기암시 습득 추가",
+        "en": "Audino gains access to Psych Up",
+        "ja": "タブンネがじこあんじを覚えられるように変更",
+        "zh": "差不多娃娃可以学会自我暗示"
+      }
+    },
+    {
+      "id": "563-psych-up",
+      "pokemon_id": "pokemon:563",
+      "learns": "psych-up",
+      "aliases": [
+        "데스니칸",
+        "Cofagrigus",
+        "デスカーン",
+        "迭失棺",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "데스니칸에 자기암시 습득 추가",
+        "en": "Cofagrigus gains access to Psych Up",
+        "ja": "デスカーンがじこあんじを覚えられるように変更",
+        "zh": "迭失棺可以学会自我暗示"
+      }
+    },
+    {
+      "id": "685-psych-up",
+      "pokemon_id": "pokemon:685",
+      "learns": "psych-up",
+      "aliases": [
+        "나루림",
+        "Slurpuff",
+        "ペロリーム",
+        "胖甜妮",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "나루림에 자기암시 습득 추가",
+        "en": "Slurpuff gains access to Psych Up",
+        "ja": "ペロリームがじこあんじを覚えられるように変更",
+        "zh": "胖甜妮可以学会自我暗示"
+      }
+    },
+    {
+      "id": "780-psych-up",
+      "pokemon_id": "pokemon:780",
+      "learns": "psych-up",
+      "aliases": [
+        "할비롱",
+        "Drampa",
+        "ジジーロン",
+        "老翁龙",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "할비롱에 자기암시 습득 추가",
+        "en": "Drampa gains access to Psych Up",
+        "ja": "ジジーロンがじこあんじを覚えられるように変更",
+        "zh": "老翁龙可以学会自我暗示"
+      }
+    },
+    {
+      "id": "979-psych-up",
+      "pokemon_id": "pokemon:979",
+      "learns": "psych-up",
+      "aliases": [
+        "저승갓숭",
+        "Annihilape",
+        "コノヨザル",
+        "弃世猴",
+        "psych-up",
+        "자기암시",
+        "Psych Up",
+        "じこあんじ",
+        "自我暗示"
+      ],
+      "summary": {
+        "ko": "저승갓숭에 자기암시 습득 추가",
+        "en": "Annihilape gains access to Psych Up",
+        "ja": "コノヨザルがじこあんじを覚えられるように変更",
+        "zh": "弃世猴可以学会自我暗示"
+      }
+    },
+    {
+      "id": "500-slack-off",
+      "pokemon_id": "pokemon:500",
+      "learns": "slack-off",
+      "aliases": [
+        "염무왕",
+        "Emboar",
+        "エンブオー",
+        "炎武王",
+        "slack-off",
+        "게으름피우기",
+        "Slack Off",
+        "なまける",
+        "偷懒"
+      ],
+      "summary": {
+        "ko": "염무왕에 게으름피우기 습득 추가",
+        "en": "Emboar gains access to Slack Off",
+        "ja": "エンブオーがなまけるを覚えられるように変更",
+        "zh": "炎武王可以学会偷懒"
+      }
+    },
+    {
+      "id": "15-roost",
+      "pokemon_id": "pokemon:15",
+      "learns": "roost",
+      "aliases": [
+        "독침붕",
+        "Beedrill",
+        "スピアー",
+        "大针蜂",
+        "roost",
+        "날개쉬기",
+        "Roost",
+        "はねやすめ",
+        "羽栖"
+      ],
+      "summary": {
+        "ko": "독침붕에 날개쉬기 습득 추가",
+        "en": "Beedrill gains access to Roost",
+        "ja": "スピアーがはねやすめを覚えられるように変更",
+        "zh": "大针蜂可以学会羽栖"
+      }
+    },
+    {
+      "id": "635-roost",
+      "pokemon_id": "pokemon:635",
+      "learns": "roost",
+      "aliases": [
+        "삼삼드래",
+        "Hydreigon",
+        "サザンドラ",
+        "三首恶龙",
+        "roost",
+        "날개쉬기",
+        "Roost",
+        "はねやすめ",
+        "羽栖"
+      ],
+      "summary": {
+        "ko": "삼삼드래에 날개쉬기 습득 추가",
         "en": "Hydreigon gains access to Roost",
-        "ja": "サザンドラがはねやすめを覚えられるようになる",
-        "zh": "三首恶龙将可以学会羽栖"
+        "ja": "サザンドラがはねやすめを覚えられるように変更",
+        "zh": "三首恶龙可以学会羽栖"
+      }
+    },
+    {
+      "id": "587-tailwind",
+      "pokemon_id": "pokemon:587",
+      "learns": "tailwind",
+      "aliases": [
+        "에몽가",
+        "Emolga",
+        "エモンガ",
+        "电飞鼠",
+        "tailwind",
+        "순풍",
+        "Tailwind",
+        "おいかぜ",
+        "顺风"
+      ],
+      "summary": {
+        "ko": "에몽가에 순풍 습득 추가",
+        "en": "Emolga gains access to Tailwind",
+        "ja": "エモンガがおいかぜを覚えられるように変更",
+        "zh": "电飞鼠可以学会顺风"
+      }
+    },
+    {
+      "id": "197-wonder-room",
+      "pokemon_id": "pokemon:197",
+      "learns": "wonder-room",
+      "aliases": [
+        "블래키",
+        "Umbreon",
+        "ブラッキー",
+        "月亮伊布",
+        "wonder-room",
+        "원더룸",
+        "Wonder Room",
+        "ワンダールーム",
+        "奇妙空间"
+      ],
+      "summary": {
+        "ko": "블래키에 원더룸 습득 추가",
+        "en": "Umbreon gains access to Wonder Room",
+        "ja": "ブラッキーがワンダールームを覚えられるように変更",
+        "zh": "月亮伊布可以学会奇妙空间"
+      }
+    },
+    {
+      "id": "134-play-rough",
+      "pokemon_id": "pokemon:134",
+      "learns": "play-rough",
+      "aliases": [
+        "샤미드",
+        "Vaporeon",
+        "シャワーズ",
+        "水伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "샤미드에 치근거리기 습득 추가",
+        "en": "Vaporeon gains access to Play Rough",
+        "ja": "シャワーズがじゃれつくを覚えられるように変更",
+        "zh": "水伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "135-play-rough",
+      "pokemon_id": "pokemon:135",
+      "learns": "play-rough",
+      "aliases": [
+        "쥬피썬더",
+        "Jolteon",
+        "サンダース",
+        "雷伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "쥬피썬더에 치근거리기 습득 추가",
+        "en": "Jolteon gains access to Play Rough",
+        "ja": "サンダースがじゃれつくを覚えられるように変更",
+        "zh": "雷伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "136-play-rough",
+      "pokemon_id": "pokemon:136",
+      "learns": "play-rough",
+      "aliases": [
+        "부스터",
+        "Flareon",
+        "ブースター",
+        "火伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "부스터에 치근거리기 습득 추가",
+        "en": "Flareon gains access to Play Rough",
+        "ja": "ブースターがじゃれつくを覚えられるように変更",
+        "zh": "火伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "196-play-rough",
+      "pokemon_id": "pokemon:196",
+      "learns": "play-rough",
+      "aliases": [
+        "에브이",
+        "Espeon",
+        "エーフィ",
+        "太阳伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "에브이에 치근거리기 습득 추가",
+        "en": "Espeon gains access to Play Rough",
+        "ja": "エーフィがじゃれつくを覚えられるように変更",
+        "zh": "太阳伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "197-play-rough",
+      "pokemon_id": "pokemon:197",
+      "learns": "play-rough",
+      "aliases": [
+        "블래키",
+        "Umbreon",
+        "ブラッキー",
+        "月亮伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "블래키에 치근거리기 습득 추가",
+        "en": "Umbreon gains access to Play Rough",
+        "ja": "ブラッキーがじゃれつくを覚えられるように変更",
+        "zh": "月亮伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "470-play-rough",
+      "pokemon_id": "pokemon:470",
+      "learns": "play-rough",
+      "aliases": [
+        "리피아",
+        "Leafeon",
+        "リーフィア",
+        "叶伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "리피아에 치근거리기 습득 추가",
+        "en": "Leafeon gains access to Play Rough",
+        "ja": "リーフィアがじゃれつくを覚えられるように変更",
+        "zh": "叶伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "471-play-rough",
+      "pokemon_id": "pokemon:471",
+      "learns": "play-rough",
+      "aliases": [
+        "글레이시아",
+        "Glaceon",
+        "グレイシア",
+        "冰伊布",
+        "play-rough",
+        "치근거리기",
+        "Play Rough",
+        "じゃれつく",
+        "嬉闹"
+      ],
+      "summary": {
+        "ko": "글레이시아에 치근거리기 습득 추가",
+        "en": "Glaceon gains access to Play Rough",
+        "ja": "グレイシアがじゃれつくを覚えられるように変更",
+        "zh": "冰伊布可以学会嬉闹"
+      }
+    },
+    {
+      "id": "flash-fire",
+      "ability_slug": "flash-fire",
+      "aliases": [
+        "flash-fire",
+        "타오르는불꽃",
+        "Flash Fire",
+        "もらいび",
+        "引火"
+      ],
+      "summary": {
+        "ko": "타오르는불꽃으로 얻은 불꽃 기술 강화 상태가 메가진화 후에도 유지됨",
+        "en": "Flash Fire grants the Fire Boost status, which persists after Mega Evolution.",
+        "ja": "もらいびで得たほのお威力アップ状態はメガシンカ後も継続",
+        "zh": "引火赋予的火属性招式强化状态在超级进化后仍然有效"
+      }
+    },
+    {
+      "id": "stalwart",
+      "ability_slug": "stalwart",
+      "aliases": [
+        "stalwart",
+        "굳건한신념",
+        "Stalwart",
+        "すじがねいり",
+        "坚毅"
+      ],
+      "summary": {
+        "ko": "굳건한신념은 기술을 끌어들이는 기술과 특성에 더해 상대의 대타출동도 무시함",
+        "en": "Stalwart bypasses opposing substitutes in addition to ignoring move redirection.",
+        "ja": "すじがねいりは技を引き受ける効果に加えて相手のみがわりも無視",
+        "zh": "坚毅除了无视吸引招式的效果，也会无视对手的替身"
       }
     }
-  ]
+  ],
+  "release_source_url": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/How-to-Update-Pokemon-Champions-3079895.html"
 }

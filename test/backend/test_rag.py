@@ -43,6 +43,25 @@ def test_chat_cites_the_official_balance_notice(setup, pokemon_id, question, exp
         assert setup.source.searches == 0
 
 
+@pytest.mark.parametrize(("question", "doc_id", "expected"), [
+    ("M-D에서 같은 도구를 두 포켓몬이 들 수 있나요?", "pokemon-champions:regulation:M-D", "Duplicate held items are prohibited"),
+    ("굳건한신념은 대타출동을 무시하나요?", "pokemon-champions:balance:877", "bypasses opposing substitutes"),
+    ("12월 2일 밸런스 패치 알려줘", "pokemon-champions:balance:877", "Frost Breath"),
+])
+def test_chat_routes_official_champions_questions_without_a_pokemon(setup, question, doc_id, expected):
+    setup.catalog.regulations = Catalog(ROOT / "data/pokemon.json").regulations
+    setup.catalog.balance_notice = load_balance_notice(ROOT / "data")
+    result = setup.service.chat(
+        ChatRequest(question=question, client_request_id=uuid4()),
+        setup.store.new_session(),
+    )
+    _, payload = next(call for call in setup.model.calls if call[0] == "generate")
+    evidence = payload["evidence"][0]
+    assert evidence["document_id"] == doc_id
+    assert expected in evidence["text"]
+    assert result["citations"][0]["source_url"].endswith("/878.html" if "regulation" in doc_id else "/877.html")
+
+
 def test_100_metadata_and_idempotent_upsert(setup):
     records = list(setup.catalog.items.values())
     assert len(records) == setup.vectors.meta.count() == 100

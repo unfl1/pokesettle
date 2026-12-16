@@ -293,7 +293,7 @@ export default function DamagePanel({
           <>
             <p className="mt-2 text-[14px] text-muted">
               {translate('원본 게임:')} {options.data.versionGroup ?? translate('자료 없음')}{' '}
-              {translate('· Champions 습득 가능 여부 미확인')}
+              {translate('· 전체 Champions 습득 목록 미검증')}
             </p>
 
             {!options.data.versionGroup && (
@@ -347,6 +347,9 @@ export default function DamagePanel({
                 <option value="egg">{translate('알 기술')}</option>
                 <option value="tutor">{translate('기술 가르침')}</option>
                 <option value="train">{translate('트레이닝')}</option>
+                {options.data?.items.some((move) => move.methods.includes('official-patch')) && (
+                  <option value="official-patch">{translate('공식 패치 · 습득 방법 미확인')}</option>
+                )}
               </select>
             </label>
           </div>
