@@ -3,7 +3,6 @@ from fastapi import APIRouter, Request, Response
 from backend.app.api import schemas
 from backend.app.api.dependencies import CatalogDep, SettingsDep, StoreDep, VectorDep
 from backend.app.api.responses import ok
-from backend.app.api.validation import regulations
 
 router = APIRouter(tags=["system"])
 
@@ -37,9 +36,9 @@ def status(request: Request, *, settings: SettingsDep, catalog: CatalogDep, vect
             "document_chunk_count": vectors.docs.count(),
             "retrieval": vectors.retrieval_settings,
             "missing": missing,
-            "regulation_verification_status": "unknown",
+            "regulation_verification_status": "verified" if catalog.regulations else "unknown",
         },
-        warnings=["일반 도감 정보이며 Champions 적격성과 전투 규칙은 미확인입니다."],
+        warnings=[] if catalog.regulations else ["Champions 참가 적격성을 확인할 규칙 자료가 없습니다."],
     )
 
 
@@ -69,5 +68,5 @@ def create_session(request: Request, response: Response, *, store: StoreDep):
     response_model=schemas.Envelope[schemas.RegulationsData],
     response_model_exclude_unset=True,
 )
-def regulation_list(request: Request, *, settings: SettingsDep):
-    return ok(request, {"items": regulations(settings)})
+def regulation_list(request: Request, *, catalog: CatalogDep):
+    return ok(request, {"items": list(catalog.regulations.values())})

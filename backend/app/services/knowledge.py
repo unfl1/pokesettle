@@ -14,6 +14,7 @@ from backend.app.battle.conversation import (
 )
 from backend.app.core.errors import ServiceError
 from backend.app.data_preparation.champions_balance import balance_evidence, matching_updates
+from backend.app.data_preparation.regulations import regulation_evidence
 from backend.app.pokemon_names import normalize_pokemon_names
 from backend.app.rag.graph import build_graph
 from backend.app.rag.guide import metadata_guide
@@ -249,7 +250,14 @@ class KnowledgeService:
             }
         notice = self.catalog.balance_notice if feature is None else None
         balance_updates = matching_updates(notice, request.question, focus)
-        if focus is None and not balance_updates:
+        official = balance_evidence(notice, balance_updates)
+        if feature is None:
+            mentioned = mentioned_pokemon(self.catalog, request.question, limit=6)
+            entries = [self.catalog.get(pid) for pid in dict.fromkeys([*mentioned, focus]) if pid]
+            official.extend(regulation_evidence(
+                self.catalog.regulations, request.question, entries, request.regulation_id,
+            ))
+        if focus is None and not official:
             result = {
                 "answer_status": "partial",
                 "answer": "내 포켓몬과 상대 포켓몬, 또는 궁금한 포켓몬 이름을 질문에 적어주세요. 도감에서 선택할 필요는 없어요.",
@@ -429,7 +437,7 @@ class KnowledgeService:
         if use_prepared_index:
             collection = {"queries": [], "source": "prepared_local_index"}
         elif focus is None:
-            collection = {"queries": [], "source": "champions_balance_notice"}
+            collection = {"queries": [], "source": "official_champions_data"}
         else:
             collection = self.collect(
                 request.pokemon_id, request.question, request.regulation_id, stage
@@ -476,7 +484,7 @@ class KnowledgeService:
                     "history": history,
                     "cache_guide": feature == "pokemon_guide",
                     "response_language": response_language,
-                    "balance_evidence": balance_evidence(notice, balance_updates),
+                    "official_evidence": official,
                 }
             )
         finally:

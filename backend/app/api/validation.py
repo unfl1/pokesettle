@@ -1,22 +1,15 @@
-import json
-
 from backend.app.core.errors import ServiceError
 
 
-def regulations(settings):
-    return [
-        json.loads(p.read_text())
-        for p in sorted((settings.data_dir / "regulations").glob("*.json"))
-    ]
+def check_regulation(regulation_id, catalog):
+    if regulation_id and regulation_id not in catalog.regulations:
+        raise ServiceError("UNKNOWN_REGULATION", "등록되지 않은 규칙입니다.", 422)
 
 
-def check_scope(request_data, service, settings):
+def check_scope(request_data, service):
     if request_data.pokemon_id:
         service.catalog.get(request_data.pokemon_id)
-    if request_data.regulation_id and request_data.regulation_id not in {
-        r["regulation_id"] for r in regulations(settings)
-    }:
-        raise ServiceError("UNKNOWN_REGULATION", "등록되지 않은 규칙입니다.", 422)
+    check_regulation(request_data.regulation_id, service.catalog)
 
 
 def ensure_ready(service, settings):

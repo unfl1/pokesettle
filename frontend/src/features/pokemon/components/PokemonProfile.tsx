@@ -97,7 +97,7 @@ export function PokemonProfile({ pokemon, locale, dictionary, headingLevel = 2 }
           </div>
           {balanceNotice && <aside className="mt-4 rounded-lg border border-line px-4 py-3 text-sm">
             <a className="font-semibold text-ink underline underline-offset-2" href={balanceNotice.sourceUrl} target="_blank" rel="noreferrer">
-              {translate('Champions {date} 점검 예정 변경', { date: balanceNotice.maintenanceDate })}
+              {translate('Champions {date} 밸런스 패치', { date: balanceNotice.maintenanceDate })}
             </a>
             <ul className="mt-1 list-disc space-y-1 pl-5 text-muted">
               {balanceNotice.summaries.map(summary => (

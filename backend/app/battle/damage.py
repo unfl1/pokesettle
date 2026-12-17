@@ -122,8 +122,9 @@ def damage_move_options(catalog, pokemon_id):
             rows[name] = {
                 # Keep the damage API contract independent of richer catalog metadata.
                 **{key: data[key] for key in (
-                    "name", "name_ko", "type", "category", "power", "accuracy", "names"
+                    "name", "name_ko", "type", "category", "power", "names"
                 )},
+                "accuracy": entry["accuracy"],
                 "supported": reason is None,
                 "unsupported_reason": reason,
                 "methods": [],
@@ -133,6 +134,18 @@ def damage_move_options(catalog, pokemon_id):
     result["items"] = sorted(
         rows.values(), key=lambda m: (m.get("type") or "", m.get("name_ko") or m["name"])
     )
+    if catalog.balance_notice and any(
+        "official-patch" in row["methods"]
+        or (result["version_group"] == "champions" and row["name"] in catalog.balance_moves)
+        for row in result["items"]
+    ):
+        result["sources"] = [
+            *result["sources"],
+            {
+                "url": catalog.balance_notice["source_url"],
+                "collected_at": catalog.balance_notice["collected_at"],
+            },
+        ]
     return result
 
 
@@ -236,7 +249,7 @@ def calculate_damage(body, catalog, settings):
             "version_group": options["version_group"],
             "move": selected["name"],
             "sources": options["sources"],
-            "champions_verified": False,
+            "champions_verified": "official-patch" in selected["methods"],
         },
         "calculation": {
             "status": "reference_scenario",
@@ -262,7 +275,7 @@ def calculate_damage(body, catalog, settings):
             "기술의 부가 효과·반동·이후 턴 변화는 계산 대상에서 제외",
             "조건부 KO는 피해 후보와 남은 HP의 정수 비교, 후보별 발생 확률·실제 게임 KO 확률 검증 아님",
         ],
-        "unknowns": ["실제 게임 피해 대조·현행 레귤레이션 적격성·기술 습득 여부 미검증"],
+        "unknowns": ["실제 게임 피해 대조·현행 레귤레이션 적격성·전체 기술 습득 목록 미검증"],
         "citations": [
             {
                 "title": "Smogon Champions reference implementation",

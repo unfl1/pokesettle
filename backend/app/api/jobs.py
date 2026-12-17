@@ -6,7 +6,7 @@ from backend.app.services.catalog_answers import catalog_navigation, is_model_fr
 
 def submit(request, response, body, kind, service, settings, session_id):
     store = service.store
-    check_scope(body, service, settings)
+    check_scope(body, service)
     focus = service.chat_focus(body, session_id) if kind == "chat" else body.pokemon_id
     navigation = catalog_navigation(service.catalog, focus, body.question) if kind == "chat" else None
     model_free = is_model_free_navigation(service.catalog, navigation, body.question)

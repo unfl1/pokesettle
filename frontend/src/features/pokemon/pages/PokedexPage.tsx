@@ -4,7 +4,6 @@ import { useI18n } from '../../../i18n/I18nProvider';
 import { useWorkspaceContext } from "../../../providers/AppProviders";
 import Link from 'next/link';
 import { pokemonSegment, pokemonName, pokemonPath } from '../routing';
-import type { Page } from '../../../types/api';
 import type { ReactNode } from 'react';
 import { useState } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
@@ -13,9 +12,9 @@ import { ArrowDown, ArrowRight, ChevronRight, CircleHelp, LoaderCircle, Search, 
 import { pokemonApi } from '../api';
 import { TypeBadge } from '../components/TypeBadge';
 import PokemonImage from '../components/PokemonImage';
-import type { PokemonSummary } from '../types';
+import type { PokemonPage } from '../types';
 
-export default function PokedexPage({ initialPage, children }: { initialPage: Page<PokemonSummary> | null; children: ReactNode }) {
+export default function PokedexPage({ initialPage, children }: { initialPage: PokemonPage | null; children: ReactNode }) {
   const { locale, t: translate } = useI18n();
   const workspace = useWorkspaceContext();
   const ready = Boolean(workspace.status.data?.ready);
@@ -26,15 +25,18 @@ export default function PokedexPage({ initialPage, children }: { initialPage: Pa
   const Heading = segment ? 'h2' : 'h1';
   const [mode, setMode] = useState<'name' | 'conditions'>('name');
   const [name, setName] = useState('');
+  const [mdOnly, setMdOnly] = useState(false);
+  const hasVerifiedRegulation = initialPage?.regulationIds?.includes('M-D');
+  const regulationId = mdOnly && hasVerifiedRegulation ? 'M-D' : undefined;
   const [condition, setCondition] = useState('');
   const [submittedCondition, setSubmittedCondition] = useState<string | null>(
     null,
   );
   const list = useInfiniteQuery({
-    queryKey: ['catalog-pages', name.trim()],
-    initialData: !name.trim() && initialPage ? { pages: [initialPage], pageParams: [initialPage.offset ?? 0] } : undefined,
+    queryKey: ['catalog-pages', name.trim(), regulationId],
+    initialData: !name.trim() && !regulationId && initialPage ? { pages: [initialPage], pageParams: [initialPage.offset ?? 0] } : undefined,
     staleTime: 60_000,
-    queryFn: ({ pageParam }) => pokemonApi.pokemon(name.trim(), pageParam),
+    queryFn: ({ pageParam }) => pokemonApi.pokemon(name.trim(), pageParam, regulationId),
     initialPageParam: 0,
     getNextPageParam: (last) => {
       const next = (last.offset ?? 0) + last.items.length;
@@ -42,12 +44,8 @@ export default function PokedexPage({ initialPage, children }: { initialPage: Pa
     },
   });
   const discovery = useInfiniteQuery({
-    queryKey: [
-      'discovery-pages',
-      submittedCondition,
-
-    ],
-    queryFn: ({ pageParam }) => pokemonApi.discover(submittedCondition!, pageParam),
+    queryKey: ['discovery-pages', submittedCondition, regulationId],
+    queryFn: ({ pageParam }) => pokemonApi.discover(submittedCondition!, pageParam, regulationId),
     initialPageParam: 0,
     enabled:
       mode === 'conditions' && submittedCondition !== null && sessionReady && ready,
@@ -106,6 +104,12 @@ export default function PokedexPage({ initialPage, children }: { initialPage: Pa
               <Sparkles size={13} />
                {translate("조건으로 찾기")} </button>
           </div>
+          {hasVerifiedRegulation && (
+            <label className="mx-4 mb-3 flex items-center gap-2 text-sm text-ink">
+              <input type="checkbox" checked={mdOnly} onChange={(event) => setMdOnly(event.target.checked)} />
+              {translate('M-D 참가 포켓몬만')}
+            </label>
+          )}
           {mode === 'name' ? (
             <div className="p-2.5 mx-4 my-0 border border-line gap-2 flex items-center bg-canvas rounded-[7px] text-muted [&_input]:border-0 [&_input]:border-[currentColor] [&_input]:w-full [&_input]:bg-[transparent] [&_input]:outline-none [&_input]:text-[14px] [&_input]:min-w-0 [&_input]:text-ink">
               <Search size={16} />
