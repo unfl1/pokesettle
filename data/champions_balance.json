@@ -878,5 +878,23 @@
       }
     }
   ],
-  "release_source_url": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/How-to-Update-Pokemon-Champions-3079895.html"
+  "release_source_url": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/How-to-Update-Pokemon-Champions-3079895.html",
+  "maintenance_fixes": [
+    {
+      "document_id": "pokemon-champions:maintenance:908",
+      "source_url": "https://champions-news.pokemon-home.com/en/page/908.html",
+      "collected_at": "2026-12-25",
+      "maintenance_date": "2026-12-17",
+      "aliases": ["Bright Powder", "BrightPowder", "bright-powder", "반짝가루", "ひかりのこな", "光粉", "2026-12-17", "12월 17일"],
+      "issue": "Bright Powder could fail to activate correctly under certain conditions."
+    },
+    {
+      "document_id": "pokemon-champions:maintenance:905",
+      "source_url": "https://champions-news.pokemon-home.com/en/page/905.html",
+      "collected_at": "2026-12-25",
+      "maintenance_date": "2026-12-10",
+      "aliases": ["Adrenaline Orb", "adrenaline-orb", "주눅구슬", "ビビリだま", "胆怯球", "2026-12-10", "12월 10일"],
+      "issue": "A Pokémon's Ability could fail to trigger correctly when its Adrenaline Orb activated."
+    }
+  ]
 }
