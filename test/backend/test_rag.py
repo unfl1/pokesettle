@@ -62,6 +62,30 @@ def test_chat_routes_official_champions_questions_without_a_pokemon(setup, quest
     assert result["citations"][0]["source_url"].endswith("/878.html" if "regulation" in doc_id else "/877.html")
 
 
+@pytest.mark.parametrize(("question", "pages"), [
+    ("포켓몬 챔피언스 최신 업데이트 있나요?", ["908", "905"]),
+    ("반짝가루 발동 오류가 수정됐나요?", ["908"]),
+    ("주눅구슬 발동 시 특성 오류가 수정됐나요?", ["905"]),
+])
+def test_chat_routes_champions_maintenance_fixes(setup, question, pages):
+    setup.catalog.balance_notice = load_balance_notice(ROOT / "data")
+    session = setup.store.new_session()
+    result = setup.service.chat(
+        ChatRequest(question=question, client_request_id=uuid4()), session,
+    )
+    _, payload = next(call for call in setup.model.calls if call[0] == "generate")
+    evidence = payload["evidence"]
+    assert [row["document_id"] for row in evidence] == [
+        f"pokemon-champions:maintenance:{page}" for page in pages
+    ]
+    assert all(row["verification_status"] == "verified" for row in evidence)
+    assert all("no new item values" in row["text"] for row in evidence)
+    assert result["citations"][0]["source_url"].endswith(f"/{pages[0]}.html")
+    saved = setup.store.messages(session, result["conversation_id"])["items"][-1]["content"]
+    assert saved["citations"] == result["citations"]
+    assert setup.source.searches == 0
+
+
 def test_100_metadata_and_idempotent_upsert(setup):
     records = list(setup.catalog.items.values())
     assert len(records) == setup.vectors.meta.count() == 100

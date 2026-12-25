@@ -13,7 +13,7 @@ from backend.app.battle.conversation import (
     resolve_named_opponent,
 )
 from backend.app.core.errors import ServiceError
-from backend.app.data_preparation.champions_balance import balance_evidence, matching_updates
+from backend.app.data_preparation.champions_balance import balance_evidence, maintenance_evidence, matching_updates
 from backend.app.data_preparation.regulations import regulation_evidence
 from backend.app.pokemon_names import normalize_pokemon_names
 from backend.app.rag.graph import build_graph
@@ -251,6 +251,7 @@ class KnowledgeService:
         notice = self.catalog.balance_notice if feature is None else None
         balance_updates = matching_updates(notice, request.question, focus)
         official = balance_evidence(notice, balance_updates)
+        official.extend(maintenance_evidence(notice, request.question))
         if feature is None:
             mentioned = mentioned_pokemon(self.catalog, request.question, limit=6)
             entries = [self.catalog.get(pid) for pid in dict.fromkeys([*mentioned, focus]) if pid]

@@ -1,4 +1,4 @@
-"""Verified Pokémon Champions balance changes layered over reference data."""
+"""Verified Pokémon Champions balance changes and maintenance notices."""
 
 import json
 import re
@@ -50,6 +50,33 @@ def balance_evidence(notice, updates):
             + "\n".join(update["summary"]["en"] for update in updates)
         ),
     }]
+
+
+def maintenance_evidence(notice, question):
+    if not notice:
+        return []
+    recent = mentions(question, ("최신", "최근", "latest", "recent", "最新", "最近"))
+    update = mentions(question, (
+        "업데이트", "패치", "점검", "update", "updates", "patch", "patches", "maintenance", "アップデート", "更新",
+    ))
+    return [
+        {
+            "evidence_id": fix["document_id"],
+            "document_id": fix["document_id"],
+            "title": f"Pokémon Champions — {fix['maintenance_date']} Maintenance Completion Notice",
+            "source_type": "web",
+            "source_url": fix["source_url"],
+            "collected_at": fix["collected_at"],
+            "game": "champions",
+            "verification_status": "verified",
+            "text": (
+                f"The {fix['maintenance_date']} Pokémon Champions maintenance fixed this issue: "
+                f"{fix['issue']} The notice gives no new item values or details of other fixes."
+            ),
+        }
+        for fix in notice.get("maintenance_fixes", [])
+        if (recent and update) or mentions(question, fix["aliases"])
+    ]
 
 
 def patched_learnset(notice, pokemon_id, detail, move_details):
