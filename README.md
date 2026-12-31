@@ -1,6 +1,6 @@
 # PokeSettle
 
-Pokémon Champions 랭크 싱글의 팀 선출과 대면 판단을 돕는 RAG 기반 포켓몬 전략 서비스
+Pokemon Champions 랭크 싱글의 팀 선출과 대면 판단을 돕는 RAG 기반 포켓몬 전략 서비스
 
 [서비스 바로가기](https://pokesettle.com/ko)
 
